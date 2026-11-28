@@ -1,0 +1,14 @@
+{
+ "c1_r_shift0": 1.0,
+ "c1_pixels": 1038336,
+ "c1_r_best": 1.0,
+ "c1_best_shift_xy": [
+  0,
+  0
+ ],
+ "c1_pass": true,
+ "c2_best_w034_tile_cover": 1.0,
+ "c2_pass": true,
+ "d_pass": true,
+ "pass": true
+}

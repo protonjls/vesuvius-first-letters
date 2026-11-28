@@ -1,0 +1,63 @@
+== fetch Studio + umbilicus (10:05:09)
+<tmp>/studio/hf/inference.py: OK
+<tmp>/studio/hf/model.py: OK
+<tmp>/studio/studio-softloss-20261023-ema.safetensors: OK
+<out>/umbilicus.json: OK
+== snap (10:06:08)
+snap_band <repo>/bandscreen/data/fit_0211 -> <out>/snap pred=https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/representations/predictions/surfaces/20250821151803-surface-20260413222639-surface-m7-L0-th0.2.zarr maxoff=15
+<repo>/bandscreen/snap.py:55: RuntimeWarning: All-NaN slice encountered
+w032 sign 1 residual median |off| 0.5
+<repo>/bandscreen/snap.py:55: RuntimeWarning: All-NaN slice encountered
+w032 sign -1 residual median |off| 3.0
+normal sign 1 (thr 127.5)
+<repo>/bandscreen/snap.py:55: RuntimeWarning: All-NaN slice encountered
+{"max_off": 15, "jump": 6.0, "sigma": 1.0, "thr": 127.5, "normal_sign": 1.0, "frac_raw_found": 0.9685181020912975, "frac_snapped": 0.9500787047447717, "median_abs_off": 1.4298152923583984, "p95_abs_off": 5.510590839385987, "winding": "w032", "check": {"frac_found": 0.7496087636932708, "median_abs_off": 0.5, "frac_centre_on_sheet": 0.641018953225526, "mean_signed_off": -0.013221990317106247}, "sign": 1, "s": 27}
+<repo>/bandscreen/snap.py:55: RuntimeWarning: All-NaN slice encountered
+{"max_off": 15, "jump": 6.0, "sigma": 1.0, "thr": 127.5, "normal_sign": 1.0, "frac_raw_found": 0.967942427216225, "frac_snapped": 0.8329516955620979, "median_abs_off": 5.561819553375244, "p95_abs_off": 10.010423183441162, "winding": "w033", "check": {"frac_found": 0.7491777009361559, "median_abs_off": 1.5, "frac_centre_on_sheet": 0.41317365269461076, "mean_signed_off": 0.018349656835198402}, "sign": 1, "s": 7}
+<repo>/bandscreen/snap.py:55: RuntimeWarning: All-NaN slice encountered
+{"max_off": 15, "jump": 6.0, "sigma": 1.0, "thr": 127.5, "normal_sign": 1.0, "frac_raw_found": 0.9709179357021996, "frac_snapped": 0.9538917089678511, "median_abs_off": 0.6968861818313599, "p95_abs_off": 3.0563466548919678, "winding": "w034", "check": {"frac_found": 0.7510645266950541, "median_abs_off": 0.5, "frac_centre_on_sheet": 0.6808876514903374, "mean_signed_off": 0.026929786428809166}, "sign": 1, "s": 6}
+<repo>/bandscreen/snap.py:55: RuntimeWarning: All-NaN slice encountered
+{"max_off": 15, "jump": 6.0, "sigma": 1.0, "thr": 127.5, "normal_sign": 1.0, "frac_raw_found": 0.9582690924041525, "frac_snapped": 0.8416075650118203, "median_abs_off": 5.480743408203125, "p95_abs_off": 9.936047172546386, "winding": "w035", "check": {"frac_found": 0.7453648444338347, "median_abs_off": 1.0, "frac_centre_on_sheet": 0.44075753958780933, "mean_signed_off": -0.061492472887039185}, "sign": 1, "s": 9}
+<repo>/bandscreen/snap.py:55: RuntimeWarning: All-NaN slice encountered
+{"max_off": 15, "jump": 6.0, "sigma": 1.0, "thr": 127.5, "normal_sign": 1.0, "frac_raw_found": 0.968215892053973, "frac_snapped": 0.9412293853073463, "median_abs_off": 1.1805200576782227, "p95_abs_off": 7.277667903900144, "winding": "w036", "check": {"frac_found": 0.7507351803126451, "median_abs_off": 0.5, "frac_centre_on_sheet": 0.6375947995666306, "mean_signed_off": 0.1563240885734558}, "sign": 1, "s": 8}
+snapped 5 windings -> <out>/snap/snapped
+== keep (10:07:07)
+{"windings": 5, "kept": 5, "parts": 1, "middle": ["w033", "w034", "w035"]}
+== iso re-grid (10:07:08)
+w032 {"nodes": 8894, "edges": 34915, "nfev": 78, "status": 2, "edge_rel_err_median": 0.005413293340856162, "edge_rel_err_p95": 0.04220704071487203, "flipped_triangles": 287, "triangles": 17330, "out_shape": [70, 217], "out_valid": 0.7406188281764319, "in_step": 20.0, "in_distortion": [0.11504106431172645, 1.2665678711503183], "out_step": 20.0, "out_distortion_median": 0.006507140858274529, "out_distortion_p95": 0.05336051301532452, "out_edges": 22180}
+w033 {"nodes": 9171, "edges": 36006, "nfev": 99, "status": 2, "edge_rel_err_median": 0.00743363433538613, "edge_rel_err_p95": 0.0442104391810052, "flipped_triangles": 277, "triangles": 17872, "out_shape": [69, 227], "out_valid": 0.7572623379939986, "in_step": 20.0, "in_distortion": [0.11691840172426049, 1.2526381659226615], "out_step": 20.0, "out_distortion_median": 0.009196503921592436, "out_distortion_p95": 0.062406517832156616, "out_edges": 23387}
+w034 {"nodes": 9456, "edges": 37133, "nfev": 122, "status": 2, "edge_rel_err_median": 0.00463620183189839, "edge_rel_err_p95": 0.03629223090308471, "flipped_triangles": 221, "triangles": 18436, "out_shape": [67, 234], "out_valid": 0.7728664370455415, "in_step": 20.0, "in_distortion": [0.10898114110213797, 1.255751146316074], "out_step": 20.0, "out_distortion_median": 0.005830593326961564, "out_distortion_p95": 0.05055357646098961, "out_edges": 23895}
+w035 {"nodes": 9729, "edges": 38210, "nfev": 114, "status": 2, "edge_rel_err_median": 0.007578879055539722, "edge_rel_err_p95": 0.05119514162513665, "flipped_triangles": 227, "triangles": 18972, "out_shape": [66, 243], "out_valid": 0.7818306522010225, "in_step": 20.0, "in_distortion": [0.11638355437422176, 1.240571207368344], "out_step": 20.0, "out_distortion_median": 0.009316190275174607, "out_distortion_p95": 0.06208422474384884, "out_edges": 24726}
+w036 {"nodes": 10005, "edges": 39300, "nfev": 177, "status": 2, "edge_rel_err_median": 0.006836500650623523, "edge_rel_err_p95": 0.06176071293163383, "flipped_triangles": 337, "triangles": 19516, "out_shape": [66, 242], "out_valid": 0.7932632106185825, "in_step": 20.0, "in_distortion": [0.12000353160089156, 1.2709663482364688], "out_step": 20.0, "out_distortion_median": 0.008699826092188168, "out_distortion_p95": 0.07014791441552326, "out_edges": 24996}
+== depth order (10:07:56)
+{"mesh": "<out>/iso/w032", "nodes": 10734, "frac_pos": 0.994, "sign": 1}
+{"mesh": "<out>/iso/w033", "nodes": 11320, "frac_pos": 0.9952, "sign": 1}
+{"mesh": "<out>/iso/w034", "nodes": 11572, "frac_pos": 0.9936, "sign": 1}
+{"mesh": "<out>/iso/w035", "nodes": 11970, "frac_pos": 0.9926, "sign": 1}
+{"mesh": "<out>/iso/w036", "nodes": 12097, "frac_pos": 0.9953, "sign": 1}
+order S (5 of 5 windings with sign +1)
+== render + Studio (10:07:57)
+band_studio iso=<out>/iso url=https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr keep=<out>/keep.txt order=S nullevery=4 stride=96 blend=none device=cuda
+w032 done N 47 render 109 s studio 109 s
+w033 done N 17 render 3 s studio 57 s
+w034 done N 17 render 3 s studio 54 s
+w035 done N 17 render 7 s studio 56 s
+w036 done N 47 render 14 s studio 108 s
+band done: 5 windings
+== sheets (10:16:42)
+7 sources, 14 tiles (4 null), 37.5 mm wide at 500 px -> 2 sheets in <out>/sheets
+== score the shipped review + checks (10:16:44)
+tiles 308 null 17 null limit per reviewer 1 positive ['B0042', 'B0291']
+R1: graded 22, candidate+ 7: B0042=w034_S, B0072=w092_S, B0085=w032_S, B0202=w092_S, B0256=w092_S, B0282=w083_S, B0291=w034_S
+R1: null tiles candidate+ 0 []; null tiles graded weak+ ['B0117', 'B0133']
+R2: graded 20, candidate+ 7: B0072=w092_S, B0085=w032_S, B0117=w030_So+15, B0202=w092_S, B0245=w073_S, B0256=w092_S, B0291=w034_S
+R2: null tiles candidate+ 1 ['B0117']; null tiles graded weak+ ['B0117']
+R3: graded 26, candidate+ 6: B0042=w034_S, B0072=w092_S, B0085=w032_S, B0202=w092_S, B0256=w092_S, B0291=w034_S
+R3: null tiles candidate+ 0 []; null tiles graded weak+ ['B0117', 'B0133']
+null rule (<= 1 per reviewer, 17 nulls) True
+HITS (map tiles candidate+ by >= 2 of 3): B0042 w034_S x0-4006 y0-1340 (2), B0072 w092_S x6009-10015 y0-2660 (3), B0085 w032_S x0-4006 y0-1400 (3), B0202 w092_S x8012-12018 y0-2660 (3), B0256 w092_S x10015-13020 y0-2660 (3), B0291 w034_S x2003-4680 y0-1340 (3)
+positive B0042 w034_S x0-4006: candidate+ by 2 of 3
+positive B0291 w034_S x2003-4680: candidate+ by 3 of 3
+{"c1_r_shift0": 1.0, "c1_pixels": 1038336, "c1_r_best": 1.0, "c1_best_shift_xy": [0, 0], "c1_pass": true, "c2_best_w034_tile_cover": 1.0, "c2_pass": true, "d_pass": true, "pass": true}
+== done rc 0 (10:16:49)
+demo rc=0 700 s

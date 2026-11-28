@@ -1,0 +1,11 @@
+tiles 308 null 17 null limit per reviewer 1 positive ['B0042', 'B0291']
+R1: graded 22, candidate+ 7: B0042=w034_S, B0072=w092_S, B0085=w032_S, B0202=w092_S, B0256=w092_S, B0282=w083_S, B0291=w034_S
+R1: null tiles candidate+ 0 []; null tiles graded weak+ ['B0117', 'B0133']
+R2: graded 20, candidate+ 7: B0072=w092_S, B0085=w032_S, B0117=w030_So+15, B0202=w092_S, B0245=w073_S, B0256=w092_S, B0291=w034_S
+R2: null tiles candidate+ 1 ['B0117']; null tiles graded weak+ ['B0117']
+R3: graded 26, candidate+ 6: B0042=w034_S, B0072=w092_S, B0085=w032_S, B0202=w092_S, B0256=w092_S, B0291=w034_S
+R3: null tiles candidate+ 0 []; null tiles graded weak+ ['B0117', 'B0133']
+null rule (<= 1 per reviewer, 17 nulls) True
+HITS (map tiles candidate+ by >= 2 of 3): B0042 w034_S x0-4006 y0-1340 (2), B0072 w092_S x6009-10015 y0-2660 (3), B0085 w032_S x0-4006 y0-1400 (3), B0202 w092_S x8012-12018 y0-2660 (3), B0256 w092_S x10015-13020 y0-2660 (3), B0291 w034_S x2003-4680 y0-1340 (3)
+positive B0042 w034_S x0-4006: candidate+ by 2 of 3
+positive B0291 w034_S x2003-4680: candidate+ by 3 of 3

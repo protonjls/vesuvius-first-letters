@@ -1,0 +1,8 @@
+bandscreen demo_0211.sh, clean checkout of protonjls/vesuvius-first-letters at 76be6de (scripts identical in the release commit)
+host: one NVIDIA H100 80GB HBM3 MIG 1g.10gb slice, 4 CPU cores, 32 GB RAM (Slurm job, 2026-11-28)
+python 3.11.5 numpy 1.25.2 scipy 1.11.2 tifffile 2025.5.10 zarr 2.18.7 pillow 12.1.1 (PY)
+VC3D: release AppImage f0e4410 (extracted, squashfs-root/AppRun)
+KPY: Python with torch (bf16 on GPU) inside an apptainer image, via WRAP="apptainer exec --nv ..."
+tests: python3 bandscreen/tests/test_bandscreen.py -> all tests passed (5 s)
+demo: rc 0, 700 s wall (Studio code + weights download 59 s, snap 59 s, iso re-grid 48 s, render + Studio 525 s)
+paths in the logs are replaced by <out> (demo output dir), <repo> (clone) and <tmp> (node-local scratch)
