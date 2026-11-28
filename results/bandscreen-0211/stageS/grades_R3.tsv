@@ -1,0 +1,28 @@
+code	grade	where	notes
+B0018	weak	middle band, full width	horizontal band of shapeless blobs ~3-5 mm; no distinct letter shapes
+B0036	weak	left half, upper-middle row	row of round blobs with regular gaps; shapeless, cut by tile grid
+B0042	candidate	middle band, centre to right third	row of ~6 hooked/arc strokes (3-4 mm) at one height with gaps; hook and Z-like shapes; borderline, could be worm-like noise
+B0062	weak	left third	dense bright worm patch; amorphous, no rows
+B0066	weak	middle band, left two thirds	row of blobs, a couple angular; shapeless
+B0067	weak	right-centre	two vertical bright bars stacked; likely seam/crack streak
+B0072	candidate	centre and right third, middle band; lower-right corner	cluster of separate stroke shapes (A-like angle, arcs, hooks, D-like loop at lower right) ~3-4 mm with thick strokes; loose row, irregular pitch; left half is flat/mismatched patch
+B0085	candidate	left half, two rows (upper-middle and lower edge)	two rows ~4 mm apart: upper row of angle/A-like forms, lower row of arcs (C/N/M-like); ~5+ forms per row in left 15 mm; right half empty
+B0117	weak	middle row, full width	horizontal row of ~10 blobs/short vertical bars with regular gaps; forms shapeless (dots/iota-like), same strip as B0133
+B0133	weak	middle row, left two thirds	overlap of B0117 right part: row of shapeless dots and a short vertical bar
+B0161	weak	right half	dense speckle with short horizontal strokes; no clear rows
+B0165	weak	lower-left, along lower edge	horizontal bright streaks/blobs band; likely streak along edge
+B0193	weak	left half	bright mottled patch with horizontal streaking; amorphous
+B0197	weak	right third	dense field of worm-like curved strokes; letter-sized but packed with no gaps or rows
+B0202	candidate	tilted row through middle, centre to right edge; second row lower-left	tilted row of ~8 separate stroke forms ~2.5-3 mm (Pi-like, arcs, loop/delta-like, Gamma-like, C/O-like) with regular gaps; second shorter row below at left; same row continues into B0256 (overlap)
+B0224	weak	tilted band, upper-left to centre	band of bright loops along a tilted ridge; resembles ring outlines/ridge, same feature as B0274
+B0226	weak	right half, lower-middle	row of shapeless blobs and short horizontal bars
+B0245	weak	middle band, centre	3-4 short bars/arcs at one height (~3-4 mm); bright amorphous patch at right edge
+B0249	weak	upper right	one cluster of angular strokes (A/Gamma-like) plus scattered blobs; isolated
+B0256	candidate	upper-left third along tilted upper edge	tilted row of ~5 stroke forms (delta/6-like loop, gamma-like, arcs) continuing B0202's row (overlap); rest of tile speckle
+B0274	weak	tilted band, centre-right	string of loops along a ridge; likely ring outlines; same feature as B0224
+B0282	weak	left half	dense mass of interlocking curved strokes; letter-sized parts but no separable row
+B0291	candidate	middle row, left 25 mm; second row along lower edge	row of ~8 separate similarly sized forms (~2.5-3 mm: Lambda/N-like, A-like, arcs, bars, T-like) with regular gaps; second row ~5 mm below at lower edge (partly cut); best text-like row-structure in this set
+B0292	weak	scattered, middle	a few shapeless blobs, one hooked form
+B0299	weak	centre	long vertical bright streak (likely crack) plus scattered blobs
+B0302	weak	upper row, left half to centre	row of blobs/short strokes; shapeless
+# sheets viewed: 26; tiles graded candidate+: 6

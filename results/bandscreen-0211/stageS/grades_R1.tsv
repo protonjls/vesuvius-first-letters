@@ -1,0 +1,24 @@
+code	grade	where	notes
+B0202	candidate	middle band, full width (tilted row descending left to right)	sheet_017; tilted row of ~8-10 separate stroke shapes ~2-3.5 mm tall with regular gaps (bar/arc/angle/loop forms, Gamma/epsilon/upsilon/omega-like); a possible second row just below on left half; not legible; likely overlaps B0256 (same row continuing)
+B0256	candidate	upper-left half, along upper edge of tilted strip	sheet_022; row of ~6-8 separate curved/angular stroke shapes ~3 mm tall continuing to centre; resembles the row in B0202 (probable overlap); not legible
+B0085	candidate	left third, two rows (upper-middle and lower edge)	sheet_008; two rows of separate stroke shapes ~3 mm tall, row pitch ~4-5 mm (angles, arcs, loops); right two-thirds is speckle only
+B0291	candidate	middle band, left two-thirds of tile	sheet_025; horizontal row of ~7 separate stroke forms ~3 mm tall with regular gaps (bars, arcs, an S/K-like shape); faint second row along lower edge
+B0072	candidate	right half, middle and lower edge	sheet_006; two tilted rows of separate stroke shapes (~3 mm) right of a grey seam region; upper row Gamma/A/Y-like, lower row Pi/omicron-like; left third is flat seam/grey
+B0042	candidate	middle band, centre to right edge	sheet_004; row of ~6 separate angular/curved stroke shapes ~3 mm tall with regular gaps; partly blob-like
+B0282	candidate	left half, middle and lower	sheet_024; dense cluster of curved strokes in 2 rough rows, letter-sized but partly merged; could be amorphous texture; right half speckle
+B0197	weak	right third	sheet_017; cluster of curved strokes, letter-sized but merged; no clear row
+B0274	weak	right half, along diagonal centre	sheet_023; chain of loop shapes along the strip diagonal; could be a crack/ribbon feature
+B0249	weak	upper right quarter	sheet_021; 2-3 stroke forms (E/A/Gamma-like) isolated; lower-left curved stroke
+B0245	weak	middle band, centre	sheet_021; short row of 3-4 bar/arc blobs; bright patch at right edge
+B0117	weak	middle band, full width	sheet_010; very straight horizontal row of small round blobs over whole width; shapeless and suspiciously straight (seam-like)
+B0018	weak	middle band, left two-thirds	sheet_002; row of curved bright blobs, shapeless
+B0036	weak	upper-middle band, left half	sheet_003; row of round blobs, shapeless
+B0066	weak	middle band, centre	sheet_006; row of blobs
+B0226	weak	right half, middle and lower	sheet_019; rows of merged blobs
+B0302	weak	upper band, left half and centre	sheet_026; row of bright patches, a vertical bar at centre
+B0220	weak	centre to right	sheet_019; amorphous bright patches with some curved strokes
+B0133	weak	middle band, left half	sheet_012; row of small blobs
+B0299	weak	upper-middle band	sheet_025; row of blobs and vertical bars
+B0055	weak	upper band	sheet_005; bright blobs in a loose row, amorphous
+B0165	weak	lower-left	sheet_014; elongated horizontal bright strokes, fibre-like
+# sheets viewed: 26; tiles graded candidate+: 7

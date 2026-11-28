@@ -1,0 +1,22 @@
+code	grade	where	notes
+B0018	weak	middle band, left two-thirds	wavy row of merged bright blobs/arcs; no separable letter forms
+B0036	weak	upper-middle band, left half	row of similarly sized shapeless blobs, regular-ish gaps; no stroke structure
+B0042	weak	mid-height band, right half	horizontal row of merged bright strokes/blobs (~2-3 mm); forms not separable
+B0066	weak	middle band, full width	row of shapeless blobs; one arc
+B0072	candidate	right half, mid-height band	low confidence: row of arcs/hooks/bar shapes ~2-3 mm (an arch, a Lambda-like angle, hook) in a dense blob field; could be texture
+B0085	candidate	left third, two rows (upper-middle and lower edge)	two rows of separate angular stroke forms (Lambda/Upsilon-like angles, arcs) ~2.5-4 mm tall, row pitch ~4-5 mm; most letter-like in sheets 1-9
+B0117	candidate	middle band, full width (single horizontal row)	single row of separate similar-size blobs and short vertical bars (~3 mm) with regular gaps; bars iota-like but most forms are round blobs; row lies along one tile-grid row (check for grid artefact)
+B0165	weak	lower edge, left half	band of merged bright blobs along lower edge
+B0197	weak	right third, full height	dense worm-like curly strokes; connected, not separable into letters
+B0202	candidate	middle tilted band (centre to right), second row below centre	best in set: tilted row of separate stroke forms (Pi/Iota-like, sigma/upsilon-like curves, hooks) ~2-3.5 mm with regular gaps, plus a fainter parallel row below (Iota/Omicron/Rho-like); possibly same strip as B0256 (check overlap)
+B0224	weak	upper-left, tilted band	chain of linked loops along one curved band; likely crack edge/ring outlines; same feature as B0274 likely
+B0226	weak	right half, two rows (middle and lower)	merged arcs/bars in two loose rows; shapes not separable
+B0245	candidate	middle band, centre (x ~40-75% of width)	row of ~5-6 separate stroke forms ~2-3 mm (loop, Upsilon-like fork, bars, oblique stroke); bright patch at right end is amorphous
+B0249	weak	upper right	small cluster of bar/angle forms (Epsilon/Gamma-like) and a vertical bar; too few for a row
+B0256	candidate	upper part of strip, left two-thirds (tilted row), second row below	tilted row of separate letter-like forms (Gamma/Tau-like bars with crossbars, sigma-like loop, Upsilon-like) ~2.5 mm; second loose row of blobs/arcs ~5 mm below; possibly same strip/feature as B0202
+B0274	weak	right half, tilted band	chain of linked loops along a curved band (crack/ring-like); likely same feature as B0224
+B0282	weak	left half	dense tangle of worm-like strokes; could hide letters but not separable
+B0291	candidate	middle band, full width; also lower edge	horizontal row of separate stroke forms (angle, bars, arcs) ~2.5-3 mm with regular gaps; second blob row along lower edge ~5 mm below
+B0299	weak	upper-middle, centre	one long vertical bar plus scattered blobs
+B0302	weak	upper half, centre	scattered bars/blobs, no clear row
+# sheets viewed: 26; tiles graded candidate+: 7
