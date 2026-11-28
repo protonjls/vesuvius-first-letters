@@ -41,6 +41,8 @@ echo "order $ORDER ($NPOS of $NALL windings with sign +1)" | tee -a $OUT/frame.j
 step "render + Studio"
 WORK=$W/studio ORDER=$ORDER NULLEVERY=4 STRIDE=96 BLEND=none STUDIO_HF=$STUDIO_DIR/hf \
   CKPT=$STUDIO_DIR/studio-softloss-20261023-ema.safetensors bash $HERE/band_studio.sh $OUT/iso $VOL $OUT/keep.txt $OUT/maps || exit 5
+NMAP=$(ls $OUT/maps/w*.json 2>/dev/null | grep -vc report); NKEEP=$(grep -c . $OUT/keep.txt)
+[ "$NMAP" -eq "$NKEEP" ] || { echo "maps for $NMAP of $NKEEP kept windings (see $OUT/maps/band.log)"; exit 5; }
 step "sheets"
 $PY $HERE/band_sheets.py $OUT/maps $OUT/keep.txt $OUT/sheets --order $ORDER --seed 1 --prefix D || exit 6
 mv $OUT/sheets/key.tsv $OUT/key.tsv

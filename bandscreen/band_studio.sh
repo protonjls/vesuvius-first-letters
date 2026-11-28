@@ -10,7 +10,7 @@
 # Env: VC3D (command that runs VC3D tools), KPY (python with torch, numpy, pillow, zarr 2.x; safetensors optional),
 #   WRAP (prefix for KPY, e.g. "apptainer exec --nv img.sif"), STUDIO_HF (dir holding Studio's hf/inference.py and model.py),
 #   CKPT (studio-softloss-20261023-ema.safetensors), ORDER (S), NULLEVERY (20), UM (9.362 voxel um), STRIDE (96),
-#   BLEND (none), BATCH (32), DEVICE (cuda if nvidia-smi sees a GPU, else cpu), NCPU (4), CACHE_GB (10), WORK (scratch dir).
+#   BLEND (none), BATCH (16; 16 fits a 10 GB H100 MIG slice at bf16, 32 does not), DEVICE (cuda if nvidia-smi sees a GPU, else cpu), NCPU (4), CACHE_GB (10), WORK (scratch dir).
 set -uo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 ISO=$1; URL=$2; KEEP=$3; MD=$4
@@ -33,7 +33,7 @@ while read -r w; do
     || { echo "$w render failed: $(tail -2 $T/render.log)" | tee -a $MD/band.log; continue; }
   t1=$(date +%s)
   $WRAP env PYTHONSAFEPATH=1 OMP_NUM_THREADS=$NCPU $KPY $HERE/studio_infer.py --sv $T/sv.zarr --hf $STUDIO_HF --ckpt $CKPT \
-    --out $MD/$w --variants "$VARS" --batch ${BATCH:-32} --device $DEVICE --amp $AMP --stride ${STRIDE:-96} --blend ${BLEND:-none} \
+    --out $MD/$w --variants "$VARS" --batch ${BATCH:-16} --device $DEVICE --amp $AMP --stride ${STRIDE:-96} --blend ${BLEND:-none} \
     > $T/st.log 2>&1 || { echo "$w studio failed: $(tail -3 $T/st.log)" | tee -a $MD/band.log; continue; }
   t2=$(date +%s)
   grep -v "bind mounting" $T/st.log >> $MD/band.log

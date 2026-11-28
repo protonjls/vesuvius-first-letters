@@ -1,0 +1,10 @@
+{
+ "input_disable_patches": true,
+ "loss_start_track_dt": 10000,
+ "loss_weight_shell_outer": 0,
+ "model_num_flow_stages": 1,
+ "track_max_track_crossing_per_step": 1,
+ "dense_spacing_mode": "grad_mag",
+ "input_use_outer_shell": false,
+ "input_use_tracks": true
+}
