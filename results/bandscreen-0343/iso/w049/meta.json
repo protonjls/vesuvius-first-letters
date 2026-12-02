@@ -1,0 +1,35 @@
+{
+ "scale": [
+  0.05,
+  0.05
+ ],
+ "bbox": [
+  [
+   3919.443603515625,
+   3318.1953125,
+   9500.958984375
+  ],
+  [
+   6024.82861328125,
+   5370.2734375,
+   10998.0009765625
+  ]
+ ],
+ "area_vx2": 6731600,
+ "area_cm2": 5.025112473600001,
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "w049_iso",
+ "source": "iso_regrid.py of snapped/w049 (mass-spring flatten, step 20.0)",
+ "snap": {
+  "max_off": 15,
+  "jump": 6.0,
+  "sigma": 1.0,
+  "thr": 127.5,
+  "normal_sign": 1.0,
+  "frac_raw_found": 0.9432818420285631,
+  "frac_snapped": 0.8222092684348586,
+  "median_abs_off": 1.9043102264404297,
+  "p95_abs_off": 6.734615898132323
+ }
+}

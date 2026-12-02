@@ -1,0 +1,98 @@
+code	grade	where	notes
+Q0001	weak	centre-right, mid band	row of shapeless bright blobs beside a dark void/hole; same outline as Q0133
+Q0004	weak	right half, lower band	row of shapeless blobs
+Q0009	weak	centre, lower band	row of shapeless blobs in speckle field
+Q0010	weak	centre, mid height	short row of 3-4 small blobs
+Q0013	weak	left half, upper band	bright banded streaks, amorphous
+Q0016	weak	right half, mid band	bright diagonal band of blobs, amorphous
+Q0025	weak	whole width, lower band	row of short horizontal dashes
+Q0026	weak	whole width, mid band	rows of short dashes/blobs
+Q0028	weak	left half	dense blob field with faint row structure
+Q0029	weak	centre, mid	cluster of blobs plus one streak
+Q0032	weak	right half, lower band	row of blobs
+Q0036	candidate	right third, lower band; left third, upper band	low confidence: lower-right row of 3 forms (c-arc, Pi/T-like, reversed-c) ~2-3.5 mm; small o-ring ~2 mm at left-centre; upper-left short bars too long (~5 mm)
+Q0040	weak	right half, lower edge	row of shapeless blobs
+Q0044	weak	centre, mid	ring-like outlines (possibly void rings)
+Q0046	weak	whole width, mid-lower	rows of shapeless blobs
+Q0048	weak	left edge; right third	left: amorphous curved-stroke patch; right: single vertical stroke (crack-like)
+Q0049	weak	lower band; upper right	S-like shape and arcs in lower row; long horizontal streak; ring at upper right
+Q0050	candidate	left third, lower band	row of 4 stroke forms (S/xi-like, reversed-C, short bar, wavy ~) ~3 mm; same feature as Q0345
+Q0051	weak	centre, lower edge	3 vertical bars and a hook along black border (possible border artefact)
+Q0053	weak	left third, lower band	row of blobs
+Q0064	weak	left half	dense blob/streak field
+Q0068	candidate	right edge, mid height	low confidence: cluster of 3-4 loops (c-arcs, o-ring ~2 mm, curl); could be small void rings
+Q0070	weak	centre, lower	amorphous blob cluster
+Q0077	weak	centre-right, lower band	bright amorphous patch with curly strokes
+Q0083	candidate	upper band full width; centre lower band	row of separate ~2-3 mm forms (hook, arc, c-loop, vertical bar, reversed-c, o-ring) at upper third; second row (c-arc, hook) ~7 mm below
+Q0087	weak	upper-left; lower band	squiggle cluster upper-left, row of blobs lower
+Q0090	candidate	right half, two rows	higher confidence: upper row V-like, Gamma/bar, C/epsilon; lower row Y/T-like, omega/Sha-like, o, arc; forms 2.5-3.5 mm, row pitch ~4.5 mm; same feature as Q0296; strip-end tile
+Q0097	weak	right, lower	diagonal streak plus blobs
+Q0100	weak	centre-right, lower	blob clusters
+Q0104	candidate	right half, mid	low confidence: tilted row of 4-5 short strokes (slash, dash, Y-shape, reversed-c, dot) ~2-3 mm
+Q0107	weak	centre and right	long streak (crack-like) plus swirl cluster at right
+Q0110	weak	whole width	dense streaky blob field
+Q0112	candidate	centre-right upper row; right lower row	higher confidence: upper row Lambda-Lambda/M, O-ring, N, inverted-T bar, Y-like; lower row arcs; forms 2.5-3.7 mm, pitch ~4.3 mm; same sequence as Q0248 right half; strip-end tile
+Q0117	weak	left half	dense blob field
+Q0122	weak	right third	blob cluster
+Q0125	weak	centre, lower	bright amorphous patch with ring outlines
+Q0130	weak	left half, upper edge	row of blobs hugging the black top border (border artefact likely)
+Q0132	candidate	centre-right, two rows	higher confidence: upper row bar, two short verticals, zigzag, h/r-like, C; lower row reversed-C, L/inverted-T, J, chi/K-like; forms 2.5-3.5 mm, pitch ~6.5 mm; same feature as right half of Q0386; strip-end tile
+Q0133	weak	centre-right, mid band	row of blobs beside dark void; same outline as Q0001
+Q0137	weak	whole tile	rows of blobs
+Q0139	weak	left half, lower	blob cluster
+Q0145	weak	upper-centre and right	isolated u/v-shaped forms in speckle
+Q0146	weak	right edge	bright blob cluster
+Q0152	weak	left half	blob field, faint rows
+Q0160	weak	left half	amorphous squiggle cluster
+Q0164	candidate	centre-right, lower band	row of 3-4 forms (colon dots, Pi-like, short vertical, Gamma/stigma-like) ~3 mm; upper-mid scattered blobs; strip-end tile
+Q0172	weak	left-centre	streaky amorphous patch; small ring
+Q0180	candidate	right third, mid band; left edge	higher confidence: row of loops c, m/omega-like, o-ring, tall f-like; second row below; C-ring at left edge; same feature as Q0263/Q0264/Q0327
+Q0187	weak	left half	rows of shapeless blobs
+Q0192	weak	left half, lower	row of arcs/blobs
+Q0194	weak	lower band	row of streaks
+Q0195	candidate	left half, two bands	low confidence: dense bright field with loop forms (o/omega-like upper, d/s-like lower) at letter size; may be texture
+Q0202	weak	centre, mid	connected squiggle row
+Q0209	weak	centre, mid	short row of blobs
+Q0214	weak	lower band	row of blobs
+Q0219	weak	left half	dense blob field
+Q0220	weak	right half	row of streaks
+Q0225	weak	right third, lower	V-shaped blob cluster
+Q0227	weak	right half	amorphous cluster
+Q0230	weak	centre and right, lower	blob clusters
+Q0233	weak	right half, mid	row of blobs
+Q0236	weak	left and centre	isolated hook/bar forms
+Q0245	candidate	upper band full width; left lower	low confidence: upper row reversed-c ring, lambda, n-arc, blob, o-ring ~2-3 mm; lower row J and blobs
+Q0246	weak	right edge	horizontal streaks and blobs
+Q0248	candidate	right half upper row; left lower row	higher confidence: right row Lambda/Y, O-ring, N, inverted-T bar (same sequence as Q0112); left row reversed-c, N, I, inverted-T; forms 2.5-3.5 mm
+Q0249	candidate	centre-right, lower band	low confidence: row of 4-5 forms (chi, a-like, short vertical, reversed-c)
+Q0250	weak	left lower; right upper	amorphous strokes
+Q0261	weak	left half	amorphous squiggles
+Q0263	candidate	centre, mid and lower bands	row c-arc, o-ring, m-like, vertical, Z/3-like; lower wavy row; same feature as Q0264/Q0180/Q0327; strip-end tile
+Q0264	candidate	centre-right, mid band; lower band	higher confidence: row c-arc, o-ring, m-like, f/long-s, I, 3-like; lower row dot, chi, short verticals; forms 2.5-3.5 mm; same feature as Q0263/Q0180/Q0327
+Q0265	weak	lower band	row of blobs/streaks
+Q0266	weak	left upper; centre lower	streaks and blobs
+Q0270	weak	lower band	amorphous bright band
+Q0281	weak	left half and right	swirls and a long streak
+Q0283	weak	centre	amorphous blob cluster
+Q0285	candidate	lower band full width	low confidence: row a-like, lambda/r, reversed-c, short vertical, then ~5 mm streak, vertical, arc
+Q0293	candidate	left-centre, upper band	row of 5-6 forms (r-like, s-hook, two short verticals, N, reversed-c) ~2-3 mm; right side blob clusters
+Q0295	weak	whole tile	blob field
+Q0296	candidate	right third, two rows; left edge	upper V, Gamma, C-ring; lower Y/T, short vertical, Sha-like; same feature as Q0090; left edge bars and J
+Q0300	weak	left and centre	streaks
+Q0302	weak	left third	comb of vertical bars (possibly fibre) plus bright patch
+Q0309	weak	whole tile	scattered strokes
+Q0314	weak	left and lower	streak plus blobs
+Q0320	weak	centre	row of blobs
+Q0321	weak	right half, lower	row of blobs
+Q0325	weak	lower-left	reversed-c and vertical strokes, isolated
+Q0326	weak	centre-left, mid	2-3 isolated loops (o-ring, hook)
+Q0327	candidate	right half mid band; left lower	row arc, c, o-ring, m-like, d-like at right edge (same feature as Q0180/Q0263/Q0264); lower-right 3/z-like forms; left hook and wavy forms
+Q0345	candidate	centre-right, lower band	row of 4-5 forms (3/z-like, reversed-c, hooked vertical, short vertical, wave) ~3 mm; same feature as Q0050
+Q0348	weak	left half	streak row
+Q0357	weak	left and lower	blob clusters
+Q0364	weak	right third	amorphous L/F-like strokes
+Q0365	weak	lower band	row of blobs
+Q0377	weak	whole tile	speckle with one small ring
+Q0385	candidate	lower band, left half; right lower	row of connected squiggles (r, n, n, u-like, vertical, bar) ~3 mm; right side wavy bar and c-arcs
+Q0386	candidate	right half two rows; left half two rows	higher confidence: right side repeats Q0132 forms (short verticals, zigzag, C; lower chi/K-like); left side two wavy rows of s/c-like forms; forms ~2.5-3.5 mm
+# sheets viewed: 33; tiles graded candidate+: 23

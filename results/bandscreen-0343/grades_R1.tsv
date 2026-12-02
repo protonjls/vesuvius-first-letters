@@ -1,0 +1,47 @@
+code	grade	where	notes
+Q0028	weak	whole tile, mid and lower rows	horizontal bright dashes in rows, dense blob field; no distinct letter forms (sheet view only)
+Q0036	candidate	right third, lower edge; left third, upper half	lower-right row of ~4 separate stroke shapes (blob, Pi-like, small bar, S/zigzag); upper-left row of bar, hooks, vertical bar; small ring ~2 mm at left-centre (could be void ring)
+Q0044	weak	centre, lower half	two loose ring-like clusters of blobs; no row
+Q0048	weak	left third (patch); right third (vertical stroke)	left is cm-scale bright patch with parallel streaks (fibre-like); right a single vertical stroke column
+Q0049	candidate	centre-left, middle and lower rows; right, upper	middle row: long bar, arc, hook; lower row: arc, bar, hook shapes; row pitch ~4.5 mm; isolated ring upper right; long bar may be a crack streak
+Q0050	candidate	left third, lower half	S-like vertical squiggle, tilde, then lower row of reversed-C arc, bar, bar; ~4 forms
+Q0051	weak	centre, lower edge	U/hook shape plus two short vertical strokes near the black border
+Q0053	candidate	left half, lower row; left, upper	lower row: L/hook, two vertical bars, dot, bar at regular gaps; upper-left S/zeta-like squiggle
+Q0068	weak	right third, middle	ring (O-like, ~2 mm) and arch shape; 2-3 forms only
+Q0077	weak	centre to right, lower half	dense bright cluster, partly amorphous patch
+Q0083	candidate	whole width, upper row and lower row	upper row: C, hook, dash, bar, N-like, ring at right; lower row: reversed-C, S-like, L; row pitch ~6.5 mm; shapes not legible
+Q0087	candidate	left third, upper row; lower right	upper-left row of 3 hook/arch forms; lower-right horizontal dashes; borderline
+Q0090	candidate	right half, two rows	upper row: Y/V-like, bar, bar, ring; lower row: T-like, bar, bar, hook; pitch ~7 mm; resembles right side of Q0296 (possible overlap)
+Q0107	weak	centre-left, middle	one long streak with hooks around it
+Q0110	weak	whole tile	dense blob field, no clear rows
+Q0112	candidate	whole tile, middle row and lower row	upper row: N-like, ring O, angle, long T/inverted-T bar; lower row: blobs, hook, L; same feature as right half of Q0248 (N O N inverted-T sequence)
+Q0132	candidate	centre to right, two rows	upper row: square dot, inverted-T bar, I, S-like, hook, wedge; lower row: lambda-like, hook, reversed-C, X-like, I; pitch ~6.7 mm; same feature as right half of Q0386
+Q0160	weak	left half, lower	amorphous bright cluster with squiggles
+Q0164	candidate	centre to right, lower row	row: dot, bar, Pi-like, then reversed-L, S-like, Pi-like hook chain; upper area scattered dots
+Q0180	candidate	right half, middle row; left edge	row "reversed-C, o, m-like, d-like, r-like" with second row below (a-like, gamma-like); same feature as Q0263, Q0264, Q0327
+Q0187	weak	left third, middle and lower	squiggles, reversed-C and S shapes in a dense field; no clear row
+Q0194	weak	lower row, centre and right	horizontal squiggles along lower row
+Q0202	weak	centre	blob cluster with squiggles
+Q0209	weak	centre	short row of small blobs
+Q0236	weak	centre, lower	vertical stroke and small blobs
+Q0245	candidate	left half, upper row; left, lower row; right edge	upper row: reversed-C, wedge, arch, hook; right: reversed-C, ring; lower-left: S-like, N-like, blobs; pitch ~5 mm
+Q0246	candidate	left two-thirds, upper row; right edge column	upper row: wedge, inverted-T, T-like (3 forms); right column of stacked shapes (epsilon/B-like); borderline
+Q0248	strong	left half, middle row; right half, middle and lower rows	clearest tile: left row reads like "(reversed-C) N I inverted-T", right row "N O N inverted-T/T"; shapes ~2-3 mm, regular gaps; second row below on right (gamma, a-like, lambda); repeated T shapes upside down suggest the image may be flipped vertically; same feature as Q0112; tentative reading, verify
+Q0249	candidate	whole width, lower row	row of separate forms: lambda, S/xi-like, a-like, hook ... reversed-C, lambda, a-like; ~6+ forms with regular gaps
+Q0250	weak	left third	vertical bar plus blob near lower edge
+Q0261	weak	left third	squiggles near left edge (sheet view only)
+Q0263	candidate	centre to right, middle row; lower row	"o m d r"-like row and squiggle row below; pitch ~4.5 mm; same feature as Q0180, Q0264, Q0327
+Q0264	candidate	centre, middle row and lower row	"o m d f"-like row; lower row dot, a-like, X, bar; same feature as Q0180, Q0263, Q0327
+Q0281	weak	whole tile, mid rows	horizontal dashes and hooks; not zoomed
+Q0285	weak	left and lower right	scattered hooks; lower-right short row of blobs
+Q0293	candidate	left two-thirds, upper row; right third, two rows	upper row: t-like, bar, bar, r-like, N, ring-dot (~6 forms); right: gamma/lambda/d-like shapes on two rows
+Q0295	weak	whole (small tile)	blobs, one vertical stroke
+Q0296	candidate	right third, two rows; left third	right upper row: Y-like, I, C, lower row: gamma-like, hook, I, delta/A-like; left: I, Pi-like arch, a-like; resembles Q0090 (possible overlap)
+Q0300	weak	centre-left, middle	horizontal streaks and a blob row
+Q0302	weak	left third	upper-left bright patch; lower-left row of short vertical bars (possibly fibre texture)
+Q0326	weak	centre-left, upper	ring (sigma/6-like), reversed-C and hook cluster
+Q0327	candidate	right half, middle row; left lower; centre upper	right row "o m d r"-like (same feature as Q0180, Q0263, Q0264); lower-left hooked squiggle row; upper ring cluster
+Q0345	candidate	centre to right, lower row	row: S-like, dash, reversed-C, I, bar, hook-dash; ~5-6 forms with regular gaps
+Q0385	candidate	left half, lower row; right half, two rows	lower-left row: S-like, N-like, N-like, I, U-shape; right: dashes and reversed-C, U, I on lower row
+Q0386	candidate	right half, two rows; left half, two rows	right half matches Q0132 (dot, inverted-T, I, S, hook / lambda, hook, X, I); left half two squiggle rows (reversed-C, S, hooks)
+# sheets viewed: 33; tiles graded candidate+: 23

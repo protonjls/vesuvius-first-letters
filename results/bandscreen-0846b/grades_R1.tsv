@@ -1,0 +1,18 @@
+code	grade	where	notes
+N0005	weak	centre, upper-middle	~1.5 cm amorphous cluster of worm-like bright strokes; no rows; same strip outline and same cluster recur in N0001, N0059, N0101, N0174, N0229, N0231 (likely structural, cm-scale patch)
+N0022	weak	left third, full height	cluster of 2-3 mm blobs/one loop in two loose bands ~3 mm apart (too close for row pitch); same feature as N0041 right half (overlap pair); shapeless, no letter forms
+N0041	weak	right half, upper two-thirds	same blob/loop band as N0022 left third (overlap pair); row of shapeless blobs, one ring-like loop; not legible
+N0058	weak	centre and right edge	one isolated vertical bar ~6 mm (too tall) plus a loop at right edge; isolated forms
+N0065	weak	upper-left lobe and right third	a ring/loop at upper-left lobe and diagonal stroke(s) on right; isolated forms, no row
+N0094	weak	middle third, upper half	row of shapeless merged blobs along upper half; no separable letter shapes
+N0096	weak	right half	field of short diagonal dashes ~3 mm, uniform orientation, no rows or regular gaps (texture-like)
+N0101	weak	centre, lower half	two near-vertical bars ~5 mm under an amorphous patch; same strip region as N0005/N0229
+N0132	weak	whole tile, centre-left	uniform field of 3-4 mm dashes/angles, mostly one orientation; no rows; blob/speckle field
+N0144	weak	middle third, upper half	a few loop/hook shapes in a cluster; no row structure
+N0148	weak	left half, upper two-thirds	cluster of angular/curved bright shapes ~3 mm; merged, no regular gaps or rows
+N0149	weak	centre, diagonal band	several parallel diagonal streaks ~5-8 mm long; fibre/streak-like, not letters
+N0174	weak	centre	one ring-like loop ~5 mm in an amorphous cluster; same strip region as N0005/N0229
+N0204	weak	left edge, full height	bright patch of stacked S/C-like curves truncated by tile edge, next to cracked surface; amorphous
+N0229	weak	centre, full height	~1x1.5 cm column of curvy strokes (S/C/loop-like) stacked vertically; cm-scale patch, no rows; recurs at same place in N0005/N0231
+N0231	weak	centre	same curvy-stroke patch as N0229 (blurrier); amorphous
+# sheets viewed: 22; tiles graded candidate+: 0

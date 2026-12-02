@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Synthetic tests of bandscreen/ (no network, no GPU): snap offset recovery, keep thresholds, frame sign on a synthetic
-cylinder in both column directions, sheet tiling/coding/key, and screening rules. Run: python3 tests/test_bandscreen.py"""
+cylinder in both column directions, sheet tiling/coding/key, screening rules and the award-tile rule. Run: python3 tests/test_bandscreen.py"""
 import json, os, subprocess, sys, tempfile
 import numpy as np
 import tifffile
@@ -100,8 +100,34 @@ def test_score(t):
     print('score ok')
 
 
+def test_award(t):
+    # two flat windings 40 voxels apart (w000 at z 100, w001 at z 140), 20-voxel grid (scale 0.05 -> 1 px per voxel);
+    # reference = a patch of nodes 1 voxel above w000 at x 400-800, y 100-300
+    R, C = 30, 60
+    yy, xx = np.mgrid[0:R, 0:C].astype(np.float32) * 20
+    for w, z in (('w000', 100.0), ('w001', 140.0)):
+        write_mesh(f'{t}/band/{w}', xx, yy, np.full((R, C), z, np.float32))
+    ry, rx = np.mgrid[0:11, 0:21].astype(np.float32) * 20
+    write_mesh(f'{t}/ref', rx + 400, ry + 100, np.full(rx.shape, 101.0, np.float32))
+    open(f'{t}/keep.txt', 'w').write('w000\nw001\n')
+    key = ['code\tsource\tkind\tx0\ty0\tx1\ty1\tsheet\tslot', 'A1\tw000_S\tmap\t0\t0\t1000\t500\t1\t1',
+           'A2\tw000_S\tmap\t700\t0\t1100\t500\t1\t2', 'A3\tw000_S\tmap\t0\t400\t1000\t580\t1\t3',
+           'A4\tw001_S\tmap\t0\t0\t1000\t500\t1\t4', 'A5\tw000_So+15\tnull\t0\t0\t1000\t500\t2\t1']
+    open(f'{t}/key.tsv', 'w').write('\n'.join(key) + '\n')
+    o = json.loads(run(f'{H}/award_tiles.py', f'{t}/ref', '0:11', '0:21', f'{t}/band', f'{t}/keep.txt', f'{t}/key.tsv'))
+    # A1 holds the whole award x-extent; A2 < half of it; A3 misses its y-extent; A4 is the wrong winding; A5 is a null
+    assert o['valid'] and list(o['award_windings']) == ['w000'] and o['codes'] == 'A1', o
+    b = o['award_windings']['w000']
+    assert abs(b['px_x'][0] - 400) <= 20 and abs(b['px_x'][1] - 800) <= 20 and o['top_share']['w001']['share'] == 0, o
+    # reference midway between the windings (20 voxels from each, beyond --max-d 15): the fit does not follow it
+    write_mesh(f'{t}/ref2', rx + 400, ry + 100, np.full(rx.shape, 120.0, np.float32))
+    o = json.loads(run(f'{H}/award_tiles.py', f'{t}/ref2', '0:11', '0:21', f'{t}/band', f'{t}/keep.txt', f'{t}/key.tsv'))
+    assert not o['valid'] and o['codes'] == '' and o['award_tiles'] == [], o
+    print('award ok')
+
+
 if __name__ == '__main__':
     with tempfile.TemporaryDirectory() as t:
-        for f in (test_snap, test_keep, test_frame, test_sheets, test_score):
+        for f in (test_snap, test_keep, test_frame, test_sheets, test_score, test_award):
             os.makedirs(f'{t}/{f.__name__}'); f(f'{t}/{f.__name__}')
     print('all tests passed')

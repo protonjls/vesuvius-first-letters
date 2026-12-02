@@ -43,6 +43,52 @@ winding w034 holds the awarded First Letters row. Its place was located before a
 `python3 bandscreen/screen_score.py results/bandscreen-0211/stageS/key_0211.tsv results/bandscreen-0211/stageS/grades_R{1,2,3}.tsv --positive B0042,B0291`
 reproduces the scoring.
 
+## Known answers on two more awarded scrolls: PHerc0343 and PHerc0846B (v0.10)
+Both scrolls were awarded First Letters prizes in 2026 and are no longer prize-eligible. We screened one band of each with
+the same pipeline (steps 2–8: m7 snap, keep, re-grid, depth order, Studio soft-loss at stride 96, 37.5 mm tiles, three
+fresh Claude Opus 5.5 reviewers with `brief_template.md`). The fits were archived villa `fit_spiral` runs from before the
+2026-11 fitter refactor, not d63d3e968. The award tiles were fixed by `award_tiles.py` from meshes and the key alone,
+before any grade was read.
+
+**Award-tile rule** (`award_tiles.py`): take the winner's mesh nodes under the awarded letters as the reference. For every
+kept winding, find the nearest winding node of each reference node. The award winding is the ONE winding with the largest
+share of reference nodes within 15 voxels. The check is valid only if that share is ≥ 50%. Award tiles are that winding's
+tiles holding ≥ 50% of the award extent in x. One winding is picked because neighbouring windings of a fit can lie within
+10 voxels of the award sheet. On the PHerc0211 band above, the rule returns w034 (98.6%) and tiles B0042 and B0291, the
+established answer. `award_blocks.py` describes a band that fails the rule.
+
+| | PHerc0343 | PHerc0846B |
+|---|---|---|
+| volume | 20250521140437, 8.64 µm, 116 keV | 20250804142305, 9.362 µm, 113 keV |
+| band | z 9500–11000, 120 windings, all kept | z 4250–5750, 120 windings, 97 kept |
+| award reference | winner's mesh ([Nieuwlaar/pherc343-first-letters](https://github.com/Nieuwlaar/pherc343-first-letters)), nodes under the 18 letter boxes | winner's grown mesh ([brkzak/Pherc0846B_submission](https://github.com/brkzak/Pherc0846B_submission)), nodes under the read lines |
+| award winding | **w047**: 89.4% of reference nodes within 15 voxels (median 8.7) | **none**: best w026 holds 13.1% (median 79 voxels) → rule invalid |
+| tiles | 388 (16 null) on 33 sheets | 253 (9 null) on 22 sheets |
+| award tiles | **Q0263 and Q0327: hits by 3 of 3 reviewers** | — |
+| all hits | 19 map tiles (w035–w049, w077, w099) | 0 (one reviewer marked one tile) |
+| null tiles graded candidate | 0, 0, 0 | 0, 0, 0 |
+
+`results/bandscreen-0343/w047_S_award_region.jpg` shows the award winding's Studio map over the award extent (stride 96,
+no blending, 1/3 scale). The 17 other PHerc0343 hits were not followed up. Text there is expected: the winner's region
+alone has 18 letter boxes.
+
+**PHerc0846B is a fit failure, not a screen failure.** 63% of the award nodes lie within 15 voxels of *some* kept winding,
+but the nearest winding changes across the region (w023 to w064; `results/bandscreen-0846b/award_blocks.txt`). The
+archived fit crosses the award sheet instead of following it. All 97 of these windings passed the keep test, which
+measures only the residual offset to the m7 prediction. A band with no hits is evidence against visible text only where
+the fit follows the sheets.
+
+**Caveats.** The PHerc0343 winner built their mesh with the same method on the same z range (villa spiral chain on
+z 9500–11000, snapped to m7), so this checks the screen where a spiral fit is known to reach the text sheet. Studio's
+training mixture includes "PHerc0343P" data from another scan volume. We did not check whether it covers this region. The
+reviewers are LLM agents.
+
+`award_demo.sh <out>` (CPU only, about 5 min) re-derives both award answers from public meshes. For PHerc0211 it re-derives
+the answer from the five shipped fit windings, snapped and re-gridded as in `demo_0211.sh`. For PHerc0343 it uses the five
+shipped re-gridded windings w045–w049 (`results/bandscreen-0343/iso/`). It then re-scores the shipped grades and checks the
+expected values. The PHerc0846B band meshes are not shipped (97 windings); `results/bandscreen-0846b/` holds the rule output,
+block table, key and grades.
+
 ## Demo (clean checkout)
 `demo_0211.sh <out>` runs steps 2–7 on five shipped raw fit windings of that band (`data/fit_0211/w032`–`w036`). It then
 checks the results with `demo_check.py`:
@@ -114,8 +160,10 @@ row. Sign −1 → R is the mirror case and is untested.
   noise as text; the known answer measures whether they catch one real row.
 - **Coverage is the fit's.** Windings that fail the keep test are skipped (27 of 118 on PHerc0211). The snap only
   corrects up to 15 voxels. Where the fit jumps between sheets, a "winding" mixes sheets. Text on a skipped or mixed
-  surface is missed.
+  surface is missed. The keep test does not catch a fit that crosses sheets (PHerc0846B above). Where a known text sheet
+  exists, check that one winding follows it (`award_tiles.py`) before reading a negative as "no text".
 - **Tile grid.** The screen runs Studio at stride 96 without blending for speed, which leaves a faint 96 px block grid.
   Blob rows along it can look like text (the one null candidate above). Follow up hits at stride 64 with Hann blending
   (`STRIDE=64 BLEND=hann`).
-- **Not tested in the demo:** the fit step, CPU-only Studio, the docker image, other scrolls and volumes.
+- **Not tested in the demos:** the fit step, CPU-only Studio, the docker image, and Studio maps or reviews of PHerc0343 and
+  PHerc0846B (shipped as results, not re-run).

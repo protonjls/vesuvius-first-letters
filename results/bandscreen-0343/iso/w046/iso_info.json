@@ -1,0 +1,22 @@
+{
+ "nodes": 16112,
+ "edges": 63551,
+ "nfev": 121,
+ "status": 2,
+ "edge_rel_err_median": 0.02209025696569844,
+ "edge_rel_err_p95": 0.12866788271431917,
+ "flipped_triangles": 1812,
+ "triangles": 31588,
+ "out_shape": [
+  112,
+  245
+ ],
+ "out_valid": 0.7330903790087464,
+ "in_distortion": [
+  0.23308527706306315,
+  0.9774423782747533
+ ],
+ "out_distortion_median": 0.025094978363182197,
+ "out_distortion_p95": 0.16729817777843237,
+ "out_edges": 39789
+}

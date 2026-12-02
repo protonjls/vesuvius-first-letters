@@ -1,0 +1,55 @@
+code	grade	where	notes
+Q0001	weak	centre-right, middle	row of shapeless blobs right of a dark crack; speckle field
+Q0009	weak	left half, lower	dense blob field, no clear letter shapes
+Q0026	weak	whole tile	rows of short blobs/streaks, no distinct forms
+Q0028	weak	left half	amorphous bright patches, some bar fragments
+Q0036	candidate	upper-left row; centre-left; lower right	low confidence: upper row of bar/arc/hook strokes; isolated vertical bar and small ring (O-like, ~2mm) mid-left; lower-right cluster of angular strokes; sizes 2-3mm
+Q0040	weak	right half, lower	cluster of blobs along lower edge
+Q0044	weak	centre and right, middle	two square ring-like outlines (possibly void rings)
+Q0046	weak	left half	streaky blobs in rough rows
+Q0048	weak	left third; right edge	bright patch left (amorphous), vertical bar right
+Q0049	weak	middle and lower rows	horizontal streak, a ring upper-right, lower row of hook-like blobs
+Q0050	candidate	left third, lower	low confidence: two short rows of S-shape, bar, wave and hook forms ~2.5-3mm; may be same place as Q0345 lower row
+Q0051	weak	centre, lower edge	Pi-like form and two bars along bottom border
+Q0053	weak	left half, lower	row of short bars
+Q0068	weak	right edge, middle	isolated ring (o) and S-like stroke
+Q0077	weak	centre-right, lower	dense bright cluster with x-like strokes, amorphous
+Q0083	candidate	upper and lower rows, full width	two rows ~6-7mm apart of separate 2mm strokes: hooks, bar, C-arc, vertical bars, delta/6-like loop; lower row arcs and Z/L shape
+Q0087	weak	upper-left; lower edge	arch/loop forms upper left, row of short arcs at bottom
+Q0090	candidate	right half (strip end), two rows	upper row nu/tau/epsilon-like forms, lower row K-like, iota, omega-like; rows ~5mm apart; same pattern as Q0296 right edge (overlap)
+Q0107	weak	right half, middle	streak plus cluster of small rings
+Q0110	weak	whole tile	speckle with streaks, no distinct letters
+Q0112	strong	right half (strip end), two rows	tentative legible line: upper row reads like N-O-Y/V then bar-T and angle; lower row hook, epsilon, kappa, iota; letters ~3mm, rows ~4-5mm apart; same text as Q0248 upper right
+Q0132	candidate	right half (strip end), two rows	upper row of 6 separate strokes (iota, lambda, iota, iota, gamma-like, epsilon); lower row reversed-C, L, iota, kappa; same pattern as Q0386 right
+Q0137	weak	whole strip-end	dense blob rows, no distinct forms
+Q0160	weak	left, lower	cluster of strokes, partly amorphous
+Q0164	candidate	right half (strip end), lower row	row of iota, tau, pi-like and connected u/m strokes ~3mm; upper scattered arcs
+Q0180	candidate	right third, middle; left edge	row o-m-iota-f/Gamma-like with dots below; C-shape at left edge; same pattern as Q0263/Q0264/Q0327
+Q0187	weak	left half	blobs in rough rows
+Q0192	weak	middle row	row of shapeless blobs
+Q0194	weak	lower row	streak and blobs along lower edge
+Q0209	weak	centre, middle	short row of small blobs
+Q0236	weak	left and centre, lower	blob clusters
+Q0245	candidate	upper row and lower-left row	upper row of arcs/angles (reversed C, lambda, arch, ring); bottom-left row hook, iota, arch forms
+Q0246	weak	right edge	H-like and S-like forms on strip end, few
+Q0247	weak	centre, upper	dense blob field
+Q0248	strong	upper right row; lower-left row; lower right	tentative: upper right N-O-Y-T-like letters in a row, lower-left reversed-C/O, N, I, perpendicular-like; lower right epsilon/kappa; ~3mm letters; overlaps Q0112 (same upper-right row) and Q0385 (lower-left row)
+Q0249	candidate	lower row, full width	row of ~7 separate strokes (iota, lambda, iota, a, iota, s-like, a-like) ~3mm
+Q0250	weak	left, lower	bright Z-like patch, amorphous
+Q0261	weak	left half	blob clusters, some arcs
+Q0263	candidate	centre-right, middle row; lower row	row o-m-iota-Gamma-Xi-like, lower row of wave/arc strokes; same as Q0180/Q0264/Q0327
+Q0264	candidate	centre-right, middle row; below	row o-m-iota-Gamma then dots row (iota a iota iota); same as Q0263
+Q0281	weak	whole tile	rows of short bars/streaks
+Q0285	weak	middle row	bars and short streaks in row
+Q0293	candidate	upper row left-centre; right half	upper row of small strokes ending in N-like form; right half s/d-like forms in two rows
+Q0296	candidate	right edge two rows; left third	right edge nu/tau/epsilon above, K-like/iota/omega-like below = same as Q0090; left third bar, s-hook, small forms
+Q0300	weak	middle and lower	horizontal streak and few hooks
+Q0302	weak	left half	parallel vertical bars, likely fibre-like texture
+Q0325	weak	left, lower	hooks/blobs in row along lower edge
+Q0326	weak	centre, upper-middle	cluster of S, ring and y-like strokes (3 forms, clustered)
+Q0327	candidate	right half, middle and lower rows	~-o-m-Gamma row (same as Q0180/Q0263), lower row epsilon/wave strokes; left lower hooks
+Q0345	candidate	centre-right, lower row	low confidence: row of S-hook, wave, reversed-C, iota, y-like strokes ~3mm; may correspond to Q0050 lower row
+Q0365	weak	lower row	row of shapeless blobs
+Q0385	candidate	lower-left row; right lower	row of hook, N-like, I, I, u-like strokes (matches Q0248 lower-left row); right lower epsilon/sigma-like cluster
+Q0386	candidate	right half two rows; left half	right: iota, lambda, iota, iota, gamma, epsilon above; reversed-C, iota, kappa below (= Q0132); left: wave/arc strokes in two rows
+# sheets viewed: 33; tiles graded candidate+: 19

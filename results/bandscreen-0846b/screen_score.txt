@@ -1,0 +1,9 @@
+tiles 253 null 9 null limit per reviewer 1 positive []
+R1: graded 16, candidate+ 0: 
+R1: null tiles candidate+ 0 []; null tiles graded weak+ []
+R2: graded 33, candidate+ 1: N0229=w049_S
+R2: null tiles candidate+ 0 []; null tiles graded weak+ ['N0137']
+R3: graded 22, candidate+ 0: 
+R3: null tiles candidate+ 0 []; null tiles graded weak+ []
+null rule (<= 1 per reviewer, 9 nulls) True
+HITS (map tiles candidate+ by >= 2 of 3 -> CONF): none

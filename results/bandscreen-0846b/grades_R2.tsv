@@ -1,0 +1,35 @@
+code	grade	where	notes
+N0004	weak	left third, upper half	a few short curved/diagonal strokes 2-3 mm in a speckle field; no row
+N0005	weak	centre, full height	branched/vertical bright cluster ~1 cm, crack-like; same physical feature as N0059/N0101/N0229/N0231 (identical strip outline, successive renders)
+N0011	weak	centre-left, lower half	horizontal band of shapeless bright blobs ~2 cm long; amorphous, no letter forms
+N0022	weak	left third, upper half	cluster of rounded arcs/loops 2-3 mm (ring, C-like curl), blob-like at zoom; no clear row
+N0041	weak	centre to right, upper half	row of curved blobs incl. a small ring and S-like curl, 1.5-2.5 mm; shapeless at zoom; borderline
+N0042	weak	left third, centre	single rectangular/U-shaped bright block ~4 mm; isolated; same block as N0093
+N0059	weak	centre, full height	vertical column of worm-like curls ~6x12 mm; same feature as N0005/N0101/N0229
+N0058	weak	centre-left	isolated vertical bar ~5 mm plus blob at right edge; one stroke
+N0065	weak	left third, upper edge	3 small arcs/hooks (C/epsilon-like, ~2 mm) along diagonal upper boundary; right half has parallel diagonal streaks (fibre-like)
+N0076	weak	left third	S-like curl and scattered blobs; no row
+N0079	weak	centre, lower half	cluster of shapeless blobs
+N0089	weak	centre, upper half	single small ring/omega form ~2 mm; isolated
+N0093	weak	centre	single U-shaped bright block ~4 mm (same as N0042)
+N0094	weak	left half, upper half	horizontal row of shapeless blobs ~2.5 cm
+N0101	weak	centre, lower half	two parallel vertical bars ~4 mm under a branched blob; same feature as N0005/N0229
+N0106	weak	left edge upper; right third	loop at strip tip; diagonal zig-zag streak at right (crack-like)
+N0108	weak	right third, centre	ring of ~5 blobs ~6 mm; shapeless (same as N0138)
+N0114	weak	right half	dense blob cluster; no rows
+N0137	weak	right half, upper	small cluster of 4-5 blobs; shapeless
+N0138	weak	centre	ring of blobs (same as N0108)
+N0144	weak	centre-left	row of short blobs/strokes; shapeless at zoom
+N0148	weak	centre, upper half	row of angular blobs incl. a V/Y-like form, 2-3 mm, broken by patch grid; borderline, read as blob field at 4x
+N0160	weak	centre	vertical blob column around a dark gap; same strip family as N0174
+N0174	weak	centre	ring of blobs around a dark void (~5 mm); ring-outline false-positive pattern
+N0195	weak	centre	diagonal bright stroke chain ~1 cm; crack-like
+N0201	weak	left third, lower half	diagonal stroke ~6 mm; single stroke
+N0204	weak	left edge, full height	stacked curved bright strokes 3-4 mm in a ~1 cm patch at strip end; cut by tile edge; same type as N0220
+N0220	weak	left edge, full height	stacked curls/blobs at strip end (same as N0204)
+N0229	candidate	centre (x 35-50%), full height	vertical column ~12 mm x 6 mm of 4-5 curved stroke forms (S/3/epsilon/omega-like, ~2 mm, regular gaps); clearest render of the recurring feature in N0005/N0059/N0101/N0231; would be a row only if text runs perpendicular to the strip; could be worm-like crack texture; low confidence
+N0231	weak	centre	same vertical curl column as N0229, blurrier
+N0246	weak	centre	vertical branched blob cluster; same strip family as N0249/N0250
+N0249	weak	right half, lower	blob cluster
+N0250	weak	right half	blob cluster
+# sheets viewed: 22; tiles graded candidate+: 1
