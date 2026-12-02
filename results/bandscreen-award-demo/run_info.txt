@@ -1,0 +1,6 @@
+commit: dad40cb bandscreen: award-tile rule and known answers on PHerc0343 and PHerc0846B
+git status --porcelain: 0 lines
+env: python 3.11.5 numpy 1.25.2 scipy 1.11.2 tifffile 2025.5.10 zarr 2.18.7 pillow 12.1.1.post0
+host: CPU job, 8 cores (Alliance nibi), VC3D f0e4410 AppImage
+tests: tests rc=0 7 s
+demo: demo rc=0 93 s

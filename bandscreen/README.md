@@ -89,6 +89,12 @@ shipped re-gridded windings w045–w049 (`results/bandscreen-0343/iso/`). It the
 expected values. The PHerc0846B band meshes are not shipped (97 windings); `results/bandscreen-0846b/` holds the rule output,
 block table, key and grades.
 
+**Clean-checkout result** (2026-12-02; commit dad40cb, CPU job with 8 cores; `results/bandscreen-award-demo/`): tests pass
+(7 s, including the award-tile rule on synthetic windings) and `award_demo.sh` exits 0 in 93 s. PHerc0211: all 5 windings
+kept; award winding w034 (98.6% of v9 nodes within 15 voxels; w035 95.0%, w033 87.4%), award tiles B0042 and B0291, graded
+candidate by 2 and 3 of 3 reviewers. PHerc0343: award winding w047 (89.4%; w048 54.0%, w046 49.7%), award tiles Q0263 and
+Q0327, each graded candidate by 3 of 3. Null rule met on both. The values equal those of the full runs.
+
 ## Demo (clean checkout)
 `demo_0211.sh <out>` runs steps 2–7 on five shipped raw fit windings of that band (`data/fit_0211/w032`–`w036`). It then
 checks the results with `demo_check.py`:
