@@ -1,0 +1,72 @@
+{
+ "scale": [
+  0.1,
+  0.1
+ ],
+ "bbox": [
+  [
+   2372.19091796875,
+   3228.819327486302,
+   8001.116283485273
+  ],
+  [
+   4321.123117972602,
+   4314.837304354311,
+   9099.472222807875
+  ]
+ ],
+ "area_vx2": 3687200,
+ "area_cm2": 3.2317218063680007,
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "w034_b3fit0211z8000_iso_crop",
+ "source": "iso_regrid.py of <node-tmp>/sn/b3-0211-d-all/snapped/w034 (mass-spring flatten, step 20.0)",
+ "grid_orientation": {
+  "z_direction_is_top_to_bottom": true
+ },
+ "snap": {
+  "max_off": 15,
+  "jump": 6.0,
+  "sigma": 1.0,
+  "thr": 127.5,
+  "normal_sign": 1.0,
+  "frac_raw_found": 0.9709179357021996,
+  "frac_snapped": 0.9538917089678511,
+  "median_abs_off": 0.6968861818313599,
+  "p95_abs_off": 3.0563466548919678
+ },
+ "crop": {
+  "src": "<project-scratch>/bandiso/b3-0211-d-all/w034",
+  "rows": [
+   0,
+   67
+  ],
+  "cols": [
+   1,
+   223
+  ],
+  "ref": "<project-scratch>/dl/v9mesh_copy",
+  "ref_box": [
+   0,
+   87,
+   0,
+   301
+  ],
+  "dist": 60.0,
+  "pad": 2
+ },
+ "refine": {
+  "tool": "tools/ref/lor.py M4",
+  "model": "<project-scratch>/ref/m4/cap1",
+  "init": "<project-scratch>/ref/init0211_w034",
+  "iters": 3,
+  "sigma": 20.0,
+  "up": 2,
+  "clip": 4.0,
+  "norm": [
+   105.53052520751953,
+   36.65290451049805
+  ],
+  "sign": 1.0
+ }
+}
