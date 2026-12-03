@@ -1,0 +1,8 @@
+const shift +0.0: signed median +0.0000 |d| median 0.0000 coverage 1.000 -> error 0.0000
+const shift +0.5: signed median -0.5000 |d| median 0.5000 coverage 1.000 -> error 0.0000
+const shift +1.0: signed median -1.0000 |d| median 1.0000 coverage 1.000 -> error 0.0000
+const shift -2.0: signed median +2.0000 |d| median 2.0000 coverage 1.000 -> error 0.0000
+field shift amp 3 (|off| max 3.00): |d| median 0.5402 vs node |field| median 0.5520, coverage 1.000
+dist_map whole-region |d| median 0.54 vs surf_dist 0.5402
+refbench tests ok
+tests rc=0 12 s

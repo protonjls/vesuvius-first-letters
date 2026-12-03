@@ -1,0 +1,4 @@
+(1) orientation sign +1 (r_fwd 0.940, r_rev -0.288) -> PASS
+(2) re-run vs shipped m4_s20: median |d| 0.0081 p90 0.0284 coverage 1.000 -> PASS
+(3) re-run award crop 1.6697 (recorded 1.667), devL 0.872 (recorded 0.872) -> PASS
+REFINE DEMO PASS

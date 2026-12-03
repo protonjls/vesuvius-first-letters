@@ -1,0 +1,27 @@
+{
+ "ref": "<clean-checkout>/refbench/data/m4_s20",
+ "rows": "0:133",
+ "cols": "0:443",
+ "tgt": "<out>/refine/m4_s20_rerun",
+ "step": 1.0,
+ "n": 4639981,
+ "coverage": 0.9999508618677533,
+ "median_abs": 0.00806791245351639,
+ "signed_median": 0.0014354247102997205,
+ "mean_signed": 0.0038236639697904573,
+ "p10_signed": -0.013863892306049438,
+ "p90_signed": 0.023929008082599516,
+ "p90_abs": 0.02836082638908235,
+ "frac_le_0p5": 0.9999993534138563,
+ "frac_le_1": 1.0,
+ "frac_le_2": 1.0,
+ "euclid_median": 0.008125553112195009,
+ "tgt_grid_rows": [
+  1,
+  133
+ ],
+ "tgt_grid_cols": [
+  0,
+  443
+ ]
+}

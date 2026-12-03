@@ -1,0 +1,12 @@
+{
+ "init_w034": {
+  "award_median_abs": 1.6423,
+  "devL_median_abs": 1.411,
+  "devTB_median_abs": 1.609
+ },
+ "m4_s20": {
+  "award_median_abs": 1.6674,
+  "devL_median_abs": 0.872,
+  "devTB_median_abs": 0.906
+ }
+}

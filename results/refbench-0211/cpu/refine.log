@@ -1,0 +1,14 @@
+meta.json: OK
+x.tif: OK
+y.tif: OK
+z.tif: OK
+{"orient_r_fwd": 0.9402058636667193, "orient_r_rev": -0.2876573309670663, "sign": 1.0}
+{"it": 0, "pred_med": 0.5947914123535156, "node_abs_med": 0.7691174745559692, "node_p90": 1.8214447021484375, "cum_abs_med": 0.7691174745559692, "t": 198.7}
+{"it": 1, "pred_med": 0.1089436411857605, "node_abs_med": 0.2737787961959839, "node_p90": 0.9121259331703185, "cum_abs_med": 1.0458005666732788, "t": 399.6}
+{"it": 2, "pred_med": 0.03014843538403511, "node_abs_med": 0.15261436998844147, "node_p90": 0.5921846389770505, "cum_abs_med": 1.1743017137050629, "t": 610.1}
+refine wall 697 s
+(1) orientation sign +1 (r_fwd 0.940, r_rev -0.288) -> PASS
+(2) re-run vs shipped m4_s20: median |d| 0.0081 p90 0.0284 coverage 1.000 -> PASS
+(3) re-run award crop 1.6697 (recorded 1.667), devL 0.872 (recorded 0.872) -> PASS
+REFINE DEMO PASS
+refine rc=0 760 s

@@ -1,0 +1,1 @@
+6b0acf9 refbench: surface-refinement benchmark on PHerc0211 (surf_dist, dev_eval, shift_mesh, lor.py learned refiner + shipped model and surfaces, demo_0211.sh, refine_demo.sh, tests)

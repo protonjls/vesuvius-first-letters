@@ -5,7 +5,7 @@ Open tools and measured results for ink detection on Herculaneum scroll CT
 with human ink labels, and the PHerc0343 First Letters region with its published letter boxes. The scripts that
 produced each number are in this repository.
 
-## Contents (v0.11, 2026-12)
+## Contents (v0.12, 2026-12)
 | directory | what it is | headline result |
 |---|---|---|
 | [`scroll_adapt/`](scroll_adapt/) | Kit for fine-tuning reader-v3 on one scroll from consensus machine pseudo-labels, with no human labels (villa `koine_machines`). Includes the label-zarr layout, weights-only init, an exact no-op control and a fixed pass bar. | **Negative on PHerc1447.** Two runs gave held-out AUC changes of +0.005/−0.020 and +0.003/−0.020 (w058/w060) against base reader-v3. Self-training on agreed pixels did not help. |
@@ -19,6 +19,7 @@ produced each number are in this repository.
 | [`isoregrid/`](isoregrid/) | CPU tool that re-grids a tifxyz surface isometrically: a mass-spring flatten of the nodes, then barycentric re-sampling on a regular grid. Spiral-fit windings (villa `fit_spiral`) are regular in (angle, z), so their column edges vary from about 16 to 44 voxels in 3D (10th to 90th percentile on PHerc0211), and renders squash the text. The tool reports the input and output distortion \|edge3D/step − 1\|, a number for the low-distortion isometric flattening that a First Letters package needs. Includes a synthetic column squash, a normal-distance check and synthetic tests. | **Known answer: PHerc0211.** The awardees' v9 mesh stays isometric (distortion median/p95 0.006/0.038) and on its surface (normal distance median 0.18 voxels). A synthetic squash goes from p95 0.594 back to 0.033. A raw spiral-fit winding of the awarded region goes from 0.109/1.256 to 0.006/0.051. In the project's own ink pipeline (not reproduced by the demo), the re-gridded winding's reader-v3 + rectina-m4 map matches the map on v9 at r 0.912, against 0.741 for the raw winding. That is map agreement, not a letter count: a blind count read no letters on the re-gridded winding's maps, nor on a HerculeX surface's maps of the same row. |
 | [`bandscreen/`](bandscreen/) | Screens a whole band of a scroll (every winding over about 1–1.4 cm of z) for text, blind. Spiral-fit windings are snapped onto the public m7 surface prediction, kept or dropped by a residual test, re-gridded isometrically, put in depth order from geometry (grid normal against the public umbilicus) and mapped whole with the Studio soft-loss ink model. Every n-th winding also gets an off-surface null map. All maps and nulls are cut into coded tiles at one physical scale for three blind reviewers, and a scorer applies a fixed hit rule and a null rule. Includes synthetic tests and a 5-winding demo. | **Known answer: PHerc0211.** On one 118-winding band (91 kept, 308 tiles, 17 null), both tiles that hold the awarded row were hits (3 of 3 and 2 of 3 reviewers). Each reviewer graded at most 1 null tile as text. The clean-checkout demo reproduces the full run's map of the award winding (r 1.000; neighbouring windings 0.18–0.19) in 700 s on a MIG 1g slice. The reviewers are LLM agents, and the known answer is optimistic: the award row was probably found with Studio maps. **v0.10: two more awarded scrolls.** `award_tiles.py` fixes which tiles show a known award region from meshes alone, before grades are read. On PHerc0343 (116 keV, 120 windings, 388 tiles), the fit follows the award sheet (w047, 89% of the winner's nodes within 15 voxels) and both award tiles were hits by 3 of 3 reviewers, with 0 null tiles graded as text. On PHerc0846B (113 keV), no winding of the archived fit follows the award sheet (best 13%), so that band's 0 hits test the fit, not the screen; the keep test did not catch it. `award_demo.sh` re-derives both award answers from public meshes on CPU in about 5 min. |
 | [`results/bandscreen-campaign/`](results/bandscreen-campaign/) | Report of the band screen run end to end on First Letters scrolls nobody had read: 30 bands on 10 eligible scrolls, yield and cost per band, follow-up controls and blind letter counts, and a calibration of the blind LLM readers. Hit locations on eligible scrolls are withheld. `tabulate.py` re-scores the 18 zero-hit bands from their shipped blind grades. | **No text found.** 27 hit tiles of 13,129 (0.21%, against 2.1% and 5.1% on the awarded PHerc0211 and PHerc0343). Of 18 places taken to controls, 4 failed them and 14 were blind-counted; the best read 1.50 legible letters, below every pack's honourable-mention anchor (2.00–3.25). Cost: about 7.5 MIG-1g hours (≈ 1.1 H100-hours) and 1–2 CPU hours per 1.5 cm band. Blind LLM readers name 3.25–4.75 letters on the PHerc0211 award image, where the papyrologists read 11. |
+| [`refbench/`](refbench/) | Benchmark for refining an automatic surface onto the papyrus sheet from CT alone. Reference: the PHerc0211 awardees' public hand-refined mesh (v9), with a fixed dev/test split (award row = test only). `surf_dist.py` gives the sub-voxel point-to-plane distance between two tifxyz surfaces; `dev_eval.py` scores the dev rows; `dist_map.py` maps the signed error; `shift_mesh.py` injects known offsets. Ships an automatic start surface (spiral fit + m7 snap + isometric re-grid), a small CT-only CNN refiner (`lor.py`) with its trained model and output, and CPU demos that re-derive every shipped number. | **Negative result.** Start surface: median 1.41 voxels from v9 on held-out dev rows, 1.64 on the award row. The CNN refiner brings the dev rows to 0.87 but leaves the award row at 1.67: its error there is structured over hundreds of voxels, and refinement keeps that pattern. Our target was ≤ 0.5. VC3D `vc_objrefine` and CT template matching did worse. For scale, the awardees' own earlier revision lies 0.52 / 0.85 from v9. Known answer: v9 shifted 0.5 / 1.0 / 2.0 voxels reads back 0.4995 / 0.9989 / 1.9979. Clean checkout: the GPU re-run of the refiner reproduces the shipped surface exactly; on CPU it lands 0.008 voxel from it. |
 | [`docs/`](docs/) | `koine_finetune_notes.md`: how koine_machines fine-tuning works, with code citations (dataset layout, label zarrs, checkpoint loading, loss masking, inference parity). `environment.md`: how to build the environment. | |
 | [`results/`](results/) | Raw outputs of every run reported above: scores, configs and run info. | |
 
@@ -52,6 +53,9 @@ produced each number are in this repository.
   it, so a band with no hits says nothing there (`award_tiles.py` tests this wherever a known sheet exists).
 - Anyone considering self-training from public-model consensus: here is a measured negative result, with the
   pseudo-label quality that produced it.
+- Anyone building a surface-refinement tool (moving an automatic mesh onto the papyrus sheet): `refbench/` gives a public
+  reference, a fixed dev/test split, a sub-voxel distance with a known-answer check, a shipped start surface and the scores of
+  four CT-only refiners, so a new method can be compared on the same ground in minutes on CPU.
 
 ## Reproduce
 Build the environment (`docs/environment.md`), then:
@@ -75,6 +79,9 @@ PY=python3 bash isoregrid/demo_0211.sh out/iso0211                              
 python3 bandscreen/tests/test_bandscreen.py                                               # CPU, seconds
 VC3D=... PY=... KPY=... WRAP=... bash bandscreen/demo_0211.sh out/bs0211                  # GPU, about 12 min
 VC3D=... PY=... bash bandscreen/award_demo.sh out/bsaward                                # CPU, about 5 min
+python3 refbench/tests/test_refbench.py                                                   # CPU, about 30 s
+PY=python3 bash refbench/demo_0211.sh out/ref0211                                         # CPU, about 1.5 min
+PY=python3 WORK=... bash refbench/refine_demo.sh out/refine0211                           # CPU 13 min or GPU 3 min
 ```
 Each run takes about 30 min on one MIG 2g.20gb H100 slice.
 
@@ -93,7 +100,8 @@ uses their official transform. The `isoregrid/` demo uses the PHerc0211 First Le
 use the Studio soft-loss model of the PHerc0211 awardee, Priyank Aranke
 ([priyankaranke/vesuvius-studio-multiscroll-cpt](https://github.com/priyankaranke/vesuvius-studio-multiscroll-cpt): code
 MIT, weights CC BY-NC 4.0, downloaded by `bandscreen/fetch_studio.sh` and not redistributed here); its demo ships five villa
-`fit_spiral` windings of PHerc0211. `bandscreen/award_demo.sh` downloads the PHerc0343 winner's mesh at a pinned commit of
+`fit_spiral` windings of PHerc0211. `refbench/` scores against that same v9 mesh (downloaded, not redistributed); its
+`data/` surfaces and model are derived from the open data and v9 and fall under the open data's CC BY-NC 4.0 terms. `bandscreen/award_demo.sh` downloads the PHerc0343 winner's mesh at a pinned commit of
 [Nieuwlaar/pherc343-first-letters](https://github.com/Nieuwlaar/pherc343-first-letters); the PHerc0846B result uses the mesh of
 [brkzak/Pherc0846B_submission](https://github.com/brkzak/Pherc0846B_submission) (not redistributed here). Scroll data: Vesuvius Challenge open data.
 

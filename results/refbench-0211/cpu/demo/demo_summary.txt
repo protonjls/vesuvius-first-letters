@@ -1,0 +1,9 @@
+KAT shift +0.5: median |d| 0.4995 signed -0.4995 coverage 1.000 -> PASS
+KAT shift +1.0: median |d| 0.9989 signed -0.9989 coverage 1.000 -> PASS
+KAT shift -2.0: median |d| 1.9979 signed +1.9979 coverage 1.000 -> PASS
+KAT PASS
+init_w034: award crop 1.6423 (recorded 1.642) devL 1.411 (recorded 1.411) devTB 1.609 -> PASS
+m4_s20: award crop 1.6674 (recorded 1.667) devL 0.872 (recorded 0.872) devTB 0.906 -> PASS
+SCORES PASS
+MAP written: award_map.png (rows: init_w034, m4_s20; red = d > 0, blue = d < 0, clip +-5 voxels; d as in README)
+REFBENCH DEMO PASS
