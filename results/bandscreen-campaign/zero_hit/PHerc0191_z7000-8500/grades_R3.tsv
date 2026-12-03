@@ -1,0 +1,14 @@
+code	grade	where	notes
+V0013	weak	lower middle	short horizontal row of bright dashes/blobs; shapeless, no letter forms (not zoomed)
+V0063	weak	centre-right, mid height	horizontal row of merged bright blobs; amorphous, no separable strokes
+V0098	weak	left-centre, lower half	one bright loop ~4 mm; likely ring around dark void
+V0104	weak	centre	curved bright arc cluster ~8 mm; single amorphous form, no row
+V0205	weak	middle band, left half	a few elongated blobs roughly in a row; shapeless
+V0279	weak	upper edge, centre-right	row of bright dashes hugging the upper surface border; likely edge/seam brightness
+V0321	weak	upper-left, near upper edge	two short rows of bright dashes; zoom shows they follow the ~1 mm block grid (tiling brightness steps), not strokes
+V0329	weak	upper-left quarter	horizontal bright dashes in 2 rows; zoom: blobs aligned to block grid, no letter shapes
+V0430	weak	middle band, full width	loose row of elongated blobs at irregular spacing; zoom: shapeless blobs
+V0444	weak	left third, upper and lower	bright blob clusters; zoom: block-grid speckle, no strokes
+V0483	weak	middle, lower half	horizontal bright bands ~5 mm apart; zoom: bands follow block-grid rows (seam/tiling artifact), no separable letter forms
+V0511	weak	upper half, centre-right	a straight bright dash row ~1 cm plus scattered blobs; zoom: one streak and blobs, no letters
+# sheets viewed: 43; tiles graded candidate+: 0

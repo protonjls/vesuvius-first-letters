@@ -1,0 +1,26 @@
+code	grade	where	notes
+N0002	weak	right edge, middle	single bracket-like form (vertical bar with short horizontal ends); isolated, no row
+N0013	weak	left third, upper part	single small loop (~3 mm), omicron-like; surrounded by speckle
+N0050	weak	right third, middle	two small C-shaped arcs ~8 mm apart in a blob field; no row
+N0094	weak	left third, lower half	one curved hook/arc stroke; rest is speckle
+N0095	weak	centre, middle	short horizontal run of shapeless blobs; no stroke shapes
+N0113	weak	left edge, upper half	one vertical bar with hook; isolated
+N0126	weak	centre, upper-middle	horizontal string of beaded dashes ~1.5 cm long; most likely a streak along a seam, not letters
+N0136	weak	right half, upper third	horizontal string of beaded dashes; streak-like, no separate letter shapes
+N0143	weak	right third, upper half	one bright curly squiggle cluster (~5 mm); morphology similar to N0402 (possibly same feature on an overlapping strip)
+N0158	weak	left third, upper half	one Gamma-like form (horizontal bar + vertical bar); right half is streaky fibre field
+N0164	weak	centre, upper half	horizontal streak with a vertical stroke beneath (Pi/Gamma-like); probably streak junction
+N0189	weak	left third, lower half	one small ring/C arc inside a blob field
+N0215	weak	centre-left, middle	one vertical stroke with bottom hook (~4 mm); isolated
+N0278	weak	right third, upper half	cluster of arcs forming ~1 cm ring; likely ring around dark void
+N0284	weak	left-centre, middle	two small C arcs (~3 mm) ~8 mm apart; no row
+N0299	weak	right half, middle	one V-shaped form (~4 mm) in a blob field
+N0370	weak	left third, middle	one V-like form and one ring in a blob cluster; no regular row
+N0381	weak	centre, lower half	one N/Lambda-like zigzag form; isolated
+N0400	weak	centre-left, middle	one Y/X-like crossing form next to amorphous patch at left edge
+N0402	weak	left-centre, upper third	one bright curly squiggle (~6 mm), same morphology as N0143
+N0437	weak	centre, lower half	short row of shapeless blobs along lower part of strip
+N0445	weak	centre-right, upper edge	three blobby vertical-ish marks near upper edge; shapeless, irregular spacing
+N0477	weak	left-centre, upper half	one small ring (omicron-like) among speckle
+N0485	weak	left half, upper third	horizontal string of dashes ~1.5 cm; streak-like
+# sheets viewed: 41; tiles graded candidate+: 0

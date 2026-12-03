@@ -1,0 +1,11 @@
+code	grade	where	notes
+M0036	weak	right third, lower edge near tip	cluster of bright blobs at strip tip next to black border, ~5 mm; amorphous, no row
+M0060	weak	centre, upper half	two stacked lens-shaped bright blobs ~3-4 mm; isolated, no neighbours in a row; same feature as M0100 (overlap)
+M0100	weak	left edge, upper half	same lens-shaped blob pair as M0060 (overlap); isolated
+M0157	weak	left third, middle	single bright angular blob ~3 mm with faint satellites; isolated
+M0206	weak	centre-right, middle	~5 mm amorphous cluster of bright blobs; cm-scale patch type, no row structure
+M0339	weak	right half, diagonal	diagonal line of small bright dots ~1.5 cm long; reads as crack/streak, not separate letters
+M0367	weak	left-centre, upper half	single bright angular blob ~4 mm; isolated
+M0429	weak	right edge, middle	~6 mm amorphous bright patch at tile edge; no row
+M0432	weak	right edge, upper half	bright angular blob ~4 mm at tile edge; isolated
+# sheets viewed: 39; tiles graded candidate+: 0

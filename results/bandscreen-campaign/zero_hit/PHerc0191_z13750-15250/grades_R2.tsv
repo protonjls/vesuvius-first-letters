@@ -1,0 +1,31 @@
+code	grade	where	notes
+R0021	weak	centre to right, lower half	row of ring-like blobs (~3-5 mm) with dark centres; ring outlines/amorphous, not letters; same feature as R0435
+R0022	weak	upper half, full width	elongated bright bars and cm-scale patches; amorphous, no letter shapes
+R0028	weak	middle band, left-centre	loose horizontal row of shapeless blobs; speckle field
+R0049	weak	left third, middle; arc at centre	isolated inverted-V (Lambda-like) form ~4 mm tall; separate ~3 mm arc at centre; no row
+R0094	weak	left third, full height	cm-scale amorphous bright patch with two small loops below; same patch likely in R0269, R0306
+R0096	weak	right half, diagonal band	tilted band of blobs; texture, no separable letter forms
+R0100	weak	left half, middle	tilted band of shapeless blobs
+R0109	weak	centre-left, middle; lower-left	isolated vertical stroke ~4 mm and a hook-shaped blob near lower edge
+R0154	weak	upper edge, full width	row of shapeless bright blobs along upper edge
+R0182	weak	middle band, centre-right	horizontal row of shapeless blobs/dashes
+R0191	weak	right of centre, middle	isolated C-shaped arc ~3 mm; other blobs shapeless
+R0223	weak	right half	amorphous patches with a bar and ring shapes; cm-scale
+R0224	weak	right of centre, lower half	isolated inverted-V (Lambda-like) form ~3.5 mm
+R0226	weak	middle band, centre	three or four isolated short dashes; no letter shapes
+R0261	weak	middle band, centre	row of shapeless blobs with one small ring
+R0266	weak	centre, middle	pair of facing arcs ( ) ~3 mm; isolated
+R0269	weak	right of centre, upper half	cm-scale amorphous patch with loops; likely same as R0094/R0306
+R0273	weak	left third, lower half	isolated inverted-V/hook form ~4 mm
+R0306	weak	centre, lower half	cm-scale amorphous patch; likely same as R0094/R0269
+R0339	weak	right half, lower-middle	row of shapeless blobs; overlaps R0340
+R0340	weak	centre, middle; left edge	stack of short horizontal dashes (lattice-like, fibre?) and an arc at left edge
+R0357	weak	centre, middle	C-arc and U/V shape near each other; 2 forms, not a row
+R0380	weak	right third, middle	C-arc and V/U blob; shapeless neighbours
+R0383	weak	centre-right, middle	few vertical strokes in loose row; shapeless
+R0388	weak	centre, upper and lower	bright blob cluster; no letter shapes
+R0419	weak	centre-right, lower half	isolated inverted-V (Lambda-like) form ~4 mm; recurs in R0049/R0224/R0273 (same feature or repeated artefact)
+R0430	weak	left half, middle	amorphous patch with E-like comb shape; not legible
+R0435	weak	centre to right, lower half	ring-like blobs; same as R0021
+R0453	weak	right third	dense fibre-like dash texture
+# sheets viewed: 40; tiles graded candidate+: 0

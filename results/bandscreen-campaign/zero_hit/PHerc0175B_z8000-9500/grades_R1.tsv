@@ -1,0 +1,34 @@
+code	grade	where	notes
+N0002	weak	right edge, upper-middle	one bright bracket/rectangle outline ~5 mm tall, isolated; nothing in a row
+N0026	weak	center to right half	dense field of curved bright strokes, amorphous cm-scale patch; no rows or regular gaps
+N0036	weak	center	single vertical curved stroke ~6 mm; isolated, crack-like
+N0039	weak	middle band, center-right	row of shapeless blobs along the strip; no letter shapes
+N0043	weak	left half, middle band	row of shapeless blobs; speckle field
+N0068	weak	upper middle	one bright curved horizontal stroke ~8 mm; single stroke, likely streak
+N0089	weak	left-center	cluster of bright angled strokes; no row structure
+N0094	weak	left third, lower	two loop/arc forms side by side; isolated
+N0126	weak	center, middle band	row of short horizontal dashes ~1.5 cm long; all same horizontal bar, reads as broken streak (zoomed)
+N0132	weak	upper right	one bright squiggle cluster ~5 mm; isolated
+N0136	weak	upper right	row of horizontal dashes along upper band; broken streak (zoomed)
+N0143	weak	upper right	one bright S/loop squiggle cluster ~5 mm, isolated (zoomed)
+N0146	weak	center, middle band	horizontal dashes; streak-like
+N0158	weak	left third, upper-middle	two horizontal bars plus one C/bracket shape ~4 mm; right half dense streaky patch; probably same feature as N0164 (zoomed)
+N0164	weak	center to right, upper band	two horizontal bars and one hooked Gamma/7-like form ~4 mm; not a row of distinct letters; likely same feature as N0158 (zoomed)
+N0215	weak	center	two vertical bar strokes ~4 mm about 1 cm apart; isolated
+N0216	weak	center to right, lower band	tilted line of dashes; streak-like
+N0241	weak	right half, middle band	horizontal dashes; streak-like
+N0278	weak	upper right	several curved arcs/loops ~4-6 mm; could be ring outlines; no clear row (zoomed)
+N0284	weak	center	arcs/hooks cluster; isolated
+N0299	weak	lower right	V-shaped form, S/2-like form and arcs within ~1.5 cm; irregular spacing, not a clean row; best letter-like shapes in this batch but below candidate (zoomed)
+N0300	weak	center to right	loop-like blobs; speckle
+N0318	weak	center	one vertical stroke ~6 mm; isolated
+N0342	weak	right half, lower-middle	horizontal streaks in a bright patch; streak/patch false-positive pattern
+N0344	weak	upper right	one long horizontal bright streak ~1.3 cm broken into dashes; seam/crack streak (zoomed)
+N0369	weak	left-center	blob cluster with vertical bars; overlaps N0370 region style
+N0370	weak	left half	V-like and loop forms within a blob cluster; no row with regular gaps (zoomed)
+N0391	weak	upper left	horizontal dash row; streak-like
+N0400	weak	left-center	one X-like crossing form ~5 mm; isolated
+N0402	weak	upper left-center	one bright S/omega-like squiggle ~6 mm; isolated (zoomed)
+N0448	weak	upper band and middle band	two rows of short horizontal dashes and blobs; shapeless (zoomed)
+N0485	weak	upper left	long horizontal broken streak ~2 cm; seam/streak false positive (zoomed)
+# sheets viewed: 41; tiles graded candidate+: 0

@@ -1,0 +1,17 @@
+code	grade	where	notes
+M0206	weak	centre, mid-height	bright cluster ~6x8 mm of merged loops/blobs; amorphous patch, no row, no separable letter shapes at 2x zoom
+M0060	weak	centre, upper half of strip, just above edge void	3-4 stacked lens-shaped bright strokes (~2-3 mm each) in a ~5 mm cluster beside a crack/void edge; not a row; same feature as M0100 left edge
+M0100	weak	left edge, upper part of strip	same lens-stroke cluster as M0060 (overlap); next to crack/void; not a row
+M0300	weak	right third, lower part near tapering end	one wavy zig-zag stroke ~4 mm (omega/M-like) near strip end; isolated, no neighbours in a row
+M0074	weak	right half, upper part	one curved U-shaped bright stroke ~4 mm; isolated
+M0083	weak	centre, mid-strip just above edge void	horizontal row of 2-3 elongated shapeless blobs (~6 mm total) running along a crack/void edge; likely crack-aligned
+M0277	weak	centre-right, lower edge	branching bright cluster ~5 mm near lower border; amorphous
+M0448	weak	centre, mid-strip above small void	row of ~4 shapeless blobs (~8 mm) along a crack line at lower border; crack-aligned
+M0028	weak	centre, middle band	loose diagonal scatter of blobs; no regular sizes/gaps
+M0429	weak	right edge, middle; left lower third	bright amorphous patch on right edge; faint short horizontal streak lower left; no row
+M0367	weak	left-centre, upper half	diagonal bright amorphous patch ~5 mm; patch/streak
+M0432	weak	right edge, upper half	bright diagonal streak/patch at tile edge; streak-like
+M0156	weak	centre	scattered blobs, one arc-like form near centre; no row
+M0339	weak	right half, diagonal across strip	dashed diagonal line of blobs ~15 mm long; reads as crack/seam streak, not text
+M0344	weak	left half, diagonal	dashed diagonal line of blobs ~10 mm; crack/seam streak
+# sheets viewed: 39; tiles graded candidate+: 0

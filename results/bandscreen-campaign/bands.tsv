@@ -1,0 +1,31 @@
+band	scroll	volume	z0	z1	fit	windings_mapped	map_tiles	null_tiles	null_rule	hit_tiles	places_confirmed	best_blind_legible	blind_bar	outcome	files
+PHerc0813_z9500-11000	PHerc0813	20250821151723	9500	11000	villa fit_spiral d63d3e968 (this project)	105	437	17	True	1	1	0.0-1.0	3.75	below bar	withheld
+PHerc0813_z6300-7800	PHerc0813	20250821151723	6300	7800	villa fit_spiral d63d3e968 (this project)	96	346	18	True	0	0	-	-	no hit	zero_hit/PHerc0813_z6300-7800
+PHerc0813_z7900-9400	PHerc0813	20250821151723	7900	9400	villa fit_spiral d63d3e968 (this project)	110	350	18	True	0	0	-	-	no hit	zero_hit/PHerc0813_z7900-9400
+PHerc0813_z10875-12375	PHerc0813	20250821151723	10875	12375	villa fit_spiral d63d3e968 (this project)	108	422	24	True	2	1	-	-	failed controls (forms wrap a CT void/crack)	withheld
+PHerc0813_z12250-13750	PHerc0813	20250821151723	12250	13750	villa fit_spiral d63d3e968 (this project)	107	395	22	True	2	1	1.50	4.25	below bar	withheld
+PHerc0813_z13700-15200	PHerc0813	20250821151723	13700	15200	villa fit_spiral d63d3e968 (this project)	119	444	20	True	1	1	0.00	4.00	below bar	withheld
+PHerc0813_z15200-16700	PHerc0813	20250821151723	15200	16700	villa fit_spiral d63d3e968 (this project)	113	378	19	True	2	2	0.75	4.25	below bar	withheld
+PHerc0191_z7000-8500	PHerc0191	20250821151635	7000	8500	villa fit_spiral d63d3e968 (this project)	120	491	22	True	0	0	-	-	no hit	zero_hit/PHerc0191_z7000-8500
+PHerc0191_z10300-11800	PHerc0191	20250821151635	10300	11800	villa fit_spiral d63d3e968 (this project)	112	442	21	True	0	0	-	-	no hit	zero_hit/PHerc0191_z10300-11800
+PHerc0191_z13750-15250	PHerc0191	20250821151635	13750	15250	villa fit_spiral d63d3e968 (this project)	113	450	20	True	0	0	-	-	no hit	zero_hit/PHerc0191_z13750-15250
+PHerc0800_z9500-11000	PHerc0800	20250521135224	9500	11000	villa fit_spiral d63d3e968 (this project)	120	502	22	False	0	0	-	-	no hit; null rule failed (a reviewer graded off-surface null tiles as text): not a valid negative	zero_hit/PHerc0800_z9500-11000
+PHerc0800_z11000-12500	PHerc0800	20250521135224	11000	12500	villa fit_spiral d63d3e968 (this project)	120	466	20	True	5	5	0.0-1.0	3.75	below bar	withheld
+PHerc0800_z12500-14000	PHerc0800	20250521135224	12500	14000	villa fit_spiral d63d3e968 (this project)	115	438	21	True	2	1	-	-	failed off-surface control	withheld
+PHerc0268_z7500-9000	PHerc0268	20251110183117	7500	9000	villa fit_spiral d63d3e968 (this project)	115	446	21	True	0	0	-	-	no hit	zero_hit/PHerc0268_z7500-9000
+PHerc0268_z9000-10500	PHerc0268	20251110183117	9000	10500	villa fit_spiral d63d3e968 (this project)	120	503	22	True	0	0	-	-	no hit	zero_hit/PHerc0268_z9000-10500
+PHerc0268_z10500-12000	PHerc0268	20251110183117	10500	12000	villa fit_spiral d63d3e968 (this project)	120	451	20	True	0	0	-	-	no hit	zero_hit/PHerc0268_z10500-12000
+PHerc0490B_z5000-6500	PHerc0490B	20250521151215	5000	6500	retired-project archive fit (earlier villa fit_spiral)	115	439	19	True	0	0	-	-	no hit	zero_hit/PHerc0490B_z5000-6500
+PHerc0490B_z7250-8750	PHerc0490B	20250521151215	7250	8750	retired-project archive fit (earlier villa fit_spiral)	87	347	19	True	0	0	-	-	no hit	zero_hit/PHerc0490B_z7250-8750
+PHerc0490A_z5750-7250	PHerc0490A	20250521151210	5750	7250	retired-project archive fit (earlier villa fit_spiral)	120	456	20	True	0	0	-	-	no hit	zero_hit/PHerc0490A_z5750-7250
+PHerc0490A_z7750-9250	PHerc0490A	20250521151210	7750	9250	retired-project archive fit (earlier villa fit_spiral)	115	439	21	True	0	0	-	-	no hit	zero_hit/PHerc0490A_z7750-9250
+PHerc0483B_z3750-5250	PHerc0483B	20251124083638	3750	5250	retired-project archive fit (earlier villa fit_spiral)	113	435	20	True	0	0	-	-	no hit	zero_hit/PHerc0483B_z3750-5250
+PHerc0483B_z5750-7250	PHerc0483B	20251124083638	5750	7250	retired-project archive fit (earlier villa fit_spiral)	117	484	20	True	0	0	-	-	no hit	zero_hit/PHerc0483B_z5750-7250
+PHerc0483B_z8250-9750	PHerc0483B	20251124083638	8250	9750	retired-project archive fit (earlier villa fit_spiral)	117	440	21	True	0	0	-	-	no hit	zero_hit/PHerc0483B_z8250-9750
+PHerc0483A_z4750-6250	PHerc0483A	20250521140913	4750	6250	retired-project archive fit (earlier villa fit_spiral)	117	455	21	True	2	1	0.25	3.50	below bar	withheld
+PHerc0483A_z8000-9500	PHerc0483A	20250521140913	8000	9500	retired-project archive fit (earlier villa fit_spiral)	101	434	25	True	0	0	-	-	no hit	zero_hit/PHerc0483A_z8000-9500
+PHerc0483A_z11000-12500	PHerc0483A	20250521140913	11000	12500	retired-project archive fit (earlier villa fit_spiral)	105	420	20	True	2	1	0.25	3.50	below bar	withheld
+PHerc0175A_z3750-5250	PHerc0175A	20250521115057	3750	5250	retired-project archive fit (earlier villa fit_spiral)	120	494	20	True	2	1	-	-	failed off-surface control	withheld
+PHerc0175A_z6250-7750	PHerc0175A	20250521115057	6250	7750	retired-project archive fit (earlier villa fit_spiral)	120	433	19	True	2	1	0.00	4.00	below bar	withheld
+PHerc0175A_z8750-10250	PHerc0175A	20250521115057	8750	10250	retired-project archive fit (earlier villa fit_spiral)	120	427	19	True	4	2	1.25	3.25	below bar (second place failed off-surface control)	withheld
+PHerc0175B_z8000-9500	PHerc0175B	20250521125822	8000	9500	retired-project archive fit (earlier villa fit_spiral)	117	465	20	True	0	0	-	-	no hit	zero_hit/PHerc0175B_z8000-9500

@@ -1,0 +1,49 @@
+code	grade	where	notes
+D0013	weak	left third, middle	ring outline ~4 mm; likely ring around void
+D0014	weak	left third, centre and upper-left	hook/L-shaped bright form plus small arc; isolated
+D0016	weak	right third, upper	short vertical bar beside a blob; isolated
+D0030	weak	left third, middle	single C-shaped arc ~4 mm; isolated
+D0031	weak	centre	cluster of shapeless blobs, no row structure
+D0035	weak	right-centre	single arc; isolated
+D0040	weak	centre	short vertical bar; isolated
+D0053	weak	left third, upper	short horizontal streak of 2-3 blobs
+D0062	weak	right-centre, upper	single bright arc ~4 mm; isolated
+D0063	weak	centre	single bright diagonal stroke
+D0065	weak	centre	single bright horizontal stroke
+D0076	weak	left-centre	stacked short bars/blobs in speckle field; zoomed, no letter forms
+D0079	weak	upper edge, full width	band of shapeless blobs along upper edge; zoomed, no separate letter shapes
+D0082	weak	left third, upper	Y-shaped bright form; isolated
+D0092	weak	centre and left	box-like loop plus short stroke; isolated
+D0108	weak	left third	small loop; isolated
+D0109	weak	left third and centre-right	blob clusters/strokes; zoomed, amorphous
+D0111	weak	left-centre	squiggle stroke; isolated
+D0133	weak	left third	small ring; isolated
+D0136	weak	centre-right, lower	loop; isolated (upper-left has seam texture)
+D0139	weak	upper half, left-centre	band of bright blob-strokes; zoomed, shapeless, no regular gaps
+D0145	weak	left third	two short bars; isolated
+D0196	weak	centre, upper half	horizontal bars and a vertical stroke; zoomed, amorphous
+D0204	weak	left third, upper	row of shapeless blobs; zoomed
+D0211	weak	right edge	single arc; isolated
+D0213	weak	centre, upper	single bright stroke
+D0222	weak	right-centre	small loop; isolated
+D0254	weak	left third, upper	square ring form; likely ring around void
+D0258	weak	right-centre	single stroke
+D0268	weak	upper edge, left half	row of shapeless blobs along upper edge; zoomed
+D0281	weak	right half, upper	band of shapeless blobs; zoomed, no letter forms
+D0293	weak	upper half, centre	cm-scale bright blob band incl. ring; zoomed, amorphous
+D0299	weak	right half, upper edge	short bright streak band
+D0337	weak	left edge, upper	single bright stroke
+D0346	weak	upper edge	bright row along upper edge; zoomed, likely edge artefact/blobs
+D0348	weak	right half, lower edge	horizontal bar along lower edge; likely seam
+D0351	weak	centre-left	squiggle stroke
+D0357	weak	centre	horizontal stroke cluster; amorphous
+D0374	weak	right third, upper	curved bright streaks; zoomed, crack-like, no letter row
+D0376	weak	left-centre	stack of short horizontal bars in a column; zoomed, amorphous
+D0381	weak	left-centre	small loop; isolated
+D0402	weak	left edge, lower	C-shaped loop; isolated
+D0422	weak	centre-right	single diagonal bar
+D0438	weak	centre, upper	small ring; isolated
+D0450	weak	left-centre	single bright stroke
+D0453	weak	upper edge, left half	row of shapeless blobs; zoomed
+D0454	weak	centre	vertical squiggle; isolated
+# sheets viewed: 39; tiles graded candidate+: 0

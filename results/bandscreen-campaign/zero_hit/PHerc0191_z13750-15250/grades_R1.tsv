@@ -1,0 +1,32 @@
+code	grade	where	notes
+R0021	weak	middle and right third, lower half	ring outlines (~3 mm) and amorphous blobs in a loose band; ring-around-void false-positive pattern; no stroke shapes
+R0022	weak	left to right third, middle band	band of amorphous bright patches with arcs; cm-scale patchiness, no separable letter forms
+R0026	weak	middle third, lower edge	cluster of 3-4 loop/arc blobs at the border; not a row
+R0028	weak	whole width, middle	row of short horizontal dashes; speckle-like, shapeless
+R0049	weak	left third, lower half	isolated inverted-V (lambda-like) form ~4 mm; plus one arc at centre; possibly same feature as R0273
+R0094	weak	left third	cm-scale amorphous patch with loop-like blobs below it (ring outlines); likely same patch as R0269
+R0096	weak	middle to right third, diagonal	tilted band of shapeless blobs
+R0100	weak	left two thirds, middle	tilted diffuse band of blobs; likely the same streak as R0130/R0336/R0469
+R0109	weak	left-centre, middle	single vertical stroke ~5 mm, isolated
+R0117	weak	left third, lower half	two ring forms ~3 mm (omicron-like or ring outlines around voids); no neighbours in a row
+R0130	weak	left to middle, middle	diagonal streak of blobs (crack-like); same feature as R0100
+R0146	weak	left to right, lower half	row of shapeless blobs near the lower border
+R0154	weak	whole width, upper edge	row of amorphous bright blobs along the upper border
+R0182	weak	whole width, middle	horizontal row of dashes/blobs; speckle, no letter shapes
+R0191	weak	middle third, lower half	short row of blobs along the lower border
+R0224	weak	right of centre, lower half	isolated inverted-V form ~4 mm; possibly same feature as R0419
+R0249	weak	middle-right, lower half	ring outline and blobs (ring-around-void pattern)
+R0261	weak	left to middle, middle	short row of blobs with one small ring; shapeless
+R0269	weak	middle third	amorphous cm-scale patch with loops below; same as R0094
+R0273	weak	left third, lower half	isolated inverted-V form; possibly same as R0049
+R0336	weak	middle, diagonal	tilted row of blobs; same streak family as R0100/R0130
+R0340	weak	left third, middle	arc plus two vertical bars ~3 mm apart, then a horizontal dash cluster; at 4x zoom they are tile-aligned blocky blobs, not clean strokes
+R0357	weak	middle, centre	cluster of small arcs/hooks (U and C shapes, 2-3 mm); no clear row
+R0383	weak	middle third, middle	one C-arc and one vertical bar among blobs; at 3x zoom no row of 3 letter forms
+R0384	weak	left half, lower half	ring outlines and amorphous patch
+R0419	weak	middle, lower half	isolated inverted-V form; possibly same as R0224
+R0430	weak	left half, middle	amorphous patch with horizontal bright bars (E-like at sheet scale, amorphous at zoom)
+R0435	weak	middle and right third, lower half	ring outlines and amorphous blobs; same pattern as R0021
+R0442	weak	middle to right, middle	amorphous bright band
+R0469	weak	middle, centre	diagonal streak cluster; same streak family as R0100/R0130
+# sheets viewed: 40; tiles graded candidate+: 0

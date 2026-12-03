@@ -1,0 +1,50 @@
+code	grade	where	notes
+M0010	weak	centre, lower half	cm-scale cluster of bright blobs; amorphous, no row
+M0011	weak	left third, lower half	blob cluster ~1 cm; amorphous
+M0018	weak	right third, middle	amorphous bright patch
+M0020	weak	left third, lower half	blob cluster; no row structure
+M0024	weak	right two thirds, lower edge; left third middle	zoomed: row of shapeless blobs along lower edge and short bars upper-left; no letter shapes
+M0025	weak	left third, upper half	zoomed: one elongated blob ~6 mm and scattered speckle
+M0038	weak	centre-right, lower half	zoomed: elongated bright band ~2 cm long (cm-scale patch); same feature as M0183
+M0041	weak	left edge, lower half	amorphous blob cluster; overlaps M0042
+M0042	weak	left edge, lower half	same cluster as M0041
+M0046	weak	left half, middle	zoomed: short horizontal line of blobs; shapeless
+M0062	weak	left third, lower half	zoomed: one vertical bar ~3 mm plus blobs; isolated form
+M0068	weak	left half, middle	zoomed: amorphous blob cluster
+M0072	weak	centre and right, lower half	zoomed: blob clusters, no rows
+M0099	weak	left third, lower half	zoomed: blob cluster
+M0108	weak	full width, lower half	zoomed: loose row of shapeless blobs
+M0120	weak	centre-left, middle	zoomed: one arc ~5 mm wide (single curved form) among blobs
+M0131	weak	centre and right, lower edge	bright amorphous patches
+M0164	weak	centre, lower half	diagonal bright patch ~1.5 cm; amorphous/streak-like
+M0170	weak	right third, lower half	blob cluster
+M0174	weak	left third, middle-lower	zoomed: blob cluster loosely ring-shaped; no letters
+M0175	weak	left half, lower half	zoomed: blob cluster
+M0177	weak	left half, lower half	zoomed: row of shapeless blobs ~2 cm long
+M0182	weak	right half, lower edge	elongated bright patch along lower edge
+M0183	weak	left half, lower half	zoomed: bright band ~2 cm; same feature as M0038
+M0186	weak	centre and right, lower half	amorphous bright patches
+M0195	weak	centre, middle	zoomed: row of shapeless blobs
+M0222	weak	left third and centre, middle	zoomed: isolated vertical bar and horizontal bar ~4 mm; no row
+M0232	weak	full width, lower-middle	zoomed: loose row of shapeless blobs
+M0252	weak	left half, lower half	amorphous bright patches
+M0279	weak	left half, lower half	zoomed: row of shapeless blobs
+M0298	weak	centre-right, lower half	blob cluster
+M0301	weak	left third and centre, middle	zoomed: vertical bar and one loop (omicron-like) ~3 mm, separated; no row
+M0313	weak	centre, middle-lower	zoomed: loose blob scatter
+M0337	weak	left half, lower half	zoomed: blob row with bright patch at left edge
+M0352	weak	centre, lower half	amorphous ring-shaped patch; same feature as M0356
+M0355	weak	centre, lower-middle	zoomed: loose row of shapeless blobs
+M0356	weak	centre, lower half	same patch as M0352
+M0361	weak	right half, lower half	zoomed: loose row of shapeless blobs
+M0363	weak	left third, lower half	amorphous bright patch
+M0370	weak	right third, middle	zoomed: parallel curved streaks ~1 cm; streak/patch, not letters
+M0382	weak	centre, lower half	blob cluster
+M0409	weak	left half, lower half	zoomed x3: two letter-sized stroke forms (~3-4 mm; a vertical stroke pair and an S/zigzag) ~6 mm apart plus faint bars; borderline, fewer than 3 clear forms
+M0412	weak	right half, lower edge	fan of bright streaks; streak artefact
+M0421	weak	left third, lower half	star-shaped amorphous patch
+M0437	weak	centre-right, lower half	loose row of shapeless blobs
+M0441	weak	right third, lower half	amorphous bright patch
+M0453	weak	left half, lower half	blob cluster
+M0462	weak	left half, lower half	loose row of shapeless blobs
+# sheets viewed: 39; tiles graded candidate+: 0

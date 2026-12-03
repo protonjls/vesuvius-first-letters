@@ -1,0 +1,27 @@
+code	grade	where	notes
+N0030	weak	left third, lower half	branching bright streak cluster near lower border; crack/seam-like, no row
+N0031	weak	centre	cm-scale amorphous bright patch with blobs around it; likely FP patch
+N0058	weak	right third, lower half	short row of 3 horizontal dash-like blobs; shapeless
+N0066	weak	left third, middle	isolated ring ~3 mm; likely ring around dark void
+N0076	weak	middle and right, upper and lower bands	two diagonal bands of elongated bright dashes along strip axis; streak/fibre-like, no letter shapes on zoom
+N0093	weak	left half, middle	cluster of short curved strokes along diagonal; blob-like on zoom
+N0117	weak	middle, lower edge	row of bright blobs along lower border; shapeless, border-following
+N0162	weak	right half, lower middle	row of 3-4 bright blobs; shapeless
+N0169	weak	right third, upper half	cluster of curved blobs/arcs ~1 cm across; no row on zoom
+N0199	weak	right half, upper middle	two long (~1 cm) parallel curved bright arcs; crack-like streaks, same morphology as N0341
+N0209	weak	left half, upper middle	short rows of horizontal dashes; shapeless
+N0217	weak	left third, upper middle	one elongated bar plus one bright blob (~4-6 mm); overlaps N0225 (same feature)
+N0225	weak	right third, upper middle	same bar+blob as N0217 (overlap); isolated, no row
+N0243	weak	right half, upper middle	cluster of squiggly bright strokes ~1 cm; no row structure
+N0244	weak	centre and right third, lower half	two squiggle/zigzag clusters each ~6-8 mm; larger than letters, no row
+N0265	weak	left half, lower half	4-5 parallel oblique short bars in a band; could be fibre texture or blobs, not letter-shaped on zoom
+N0320	weak	centre, lower middle	isolated ring ~3 mm (omicron-sized) but alone; likely ring around void
+N0326	weak	left third, middle	ring around dark core; FP class
+N0327	weak	centre, middle	ring around dark core; FP class
+N0341	weak	left third, upper half	two long curved parallel bright arcs (~1 cm); crack-like, same morphology as N0199
+N0373	weak	centre, middle	several ring/loop shapes in a loose cluster; rings around voids on zoom, no row
+N0376	weak	left third, upper and lower edge	bright curved strokes at strip border; edge artefact likely
+N0411	weak	left third lower, centre	squiggle cluster plus a vertical bar ~5 mm; isolated
+N0425	weak	left half, middle	cluster of squiggly blobs; no row
+N0442	weak	right half, middle	ring around dark void; FP class
+# sheets viewed: 39; tiles graded candidate+: 0

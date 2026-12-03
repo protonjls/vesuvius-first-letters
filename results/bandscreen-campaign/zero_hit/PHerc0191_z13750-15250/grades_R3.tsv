@@ -1,0 +1,19 @@
+code	grade	where	notes
+R0049	weak	left third, lower half	isolated lambda/inverted-V form ~4 mm tall plus a small arch mid-tile; no row; rest is speckle
+R0094	weak	left third, lower edge	cm-scale amorphous bright patch with two adjacent curled forms below it (reads like "S7"); not a row
+R0100	weak	left two thirds, middle band	curved band of shapeless blobs; no distinct strokes
+R0154	weak	full width, upper edge	row of shapeless bright blobs along the upper margin; no letter shapes on zoom
+R0182	weak	middle to right, middle band	loose horizontal run of short bright dashes/blobs; shapeless
+R0191	weak	right third, middle	one isolated C-like arc ~3 mm; surroundings speckle
+R0224	weak	right half, lower middle	isolated lambda/inverted-V form ~4 mm; no neighbours forming a row
+R0226	weak	middle to right, middle	a few short horizontal dashes at irregular spacing; shapeless
+R0261	weak	middle, middle band	a dash and one or two small round forms; no regular row
+R0273	weak	left third, lower half	isolated U/V-like form ~3 mm
+R0339	weak	right half, lower middle	cluster of short horizontal dashes; overlaps R0340 content
+R0340	weak	left half, middle band	cluster of short horizontal dashes/blobs; shapeless on zoom
+R0357	weak	left half, middle	loose cluster of curved blobs (hook, U-like); on 4x zoom they are blobby, no regular row
+R0380	weak	right half, middle	two or three curved/loop forms ~3 mm, irregularly placed; borderline but not letter-like on zoom
+R0383	weak	middle, middle band	two vertical bar/arc strokes ~3-4 mm with ~5 mm gap; no third form
+R0419	weak	right half, lower middle	isolated lambda/inverted-V form ~3.5 mm (same shape type as R0049, R0224)
+R0435	weak	middle to right, middle band	ring outline around dark void plus amorphous bright mass; likely false positive
+# sheets viewed: 40; tiles graded candidate+: 0

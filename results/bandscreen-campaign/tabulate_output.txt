@@ -1,0 +1,31 @@
+ok  PHerc0813_z6300-7800     map tiles  346 null  18 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0813_z7900-9400     map tiles  350 null  18 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0191_z7000-8500     map tiles  491 null  22 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0191_z10300-11800   map tiles  442 null  21 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0191_z13750-15250   map tiles  450 null  20 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0800_z9500-11000    map tiles  502 null  22 null rule False candidate+ per reviewer [1, 0, 2] hits none
+ok  PHerc0268_z7500-9000     map tiles  446 null  21 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0268_z9000-10500    map tiles  503 null  22 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0268_z10500-12000   map tiles  451 null  20 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0490B_z5000-6500    map tiles  439 null  19 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0490B_z7250-8750    map tiles  347 null  19 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0490A_z5750-7250    map tiles  456 null  20 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0490A_z7750-9250    map tiles  439 null  21 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0483B_z3750-5250    map tiles  435 null  20 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0483B_z5750-7250    map tiles  484 null  20 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0483B_z8250-9750    map tiles  440 null  21 null rule True  candidate+ per reviewer [1, 0, 0] hits none
+ok  PHerc0483A_z8000-9500    map tiles  434 null  25 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+ok  PHerc0175B_z8000-9500    map tiles  465 null  20 null rule True  candidate+ per reviewer [0, 0, 0] hits none
+
+30 bands on 10 scrolls: 13129 map tiles, 611 null tiles, 27 hit tiles (0.21%), 18 bands with no hit, 18 places taken to controls
+  PHerc0175A  bands 3  map tiles  1354  hit tiles  8  places 4
+  PHerc0175B  bands 1  map tiles   465  hit tiles  0  places 0
+  PHerc0191   bands 3  map tiles  1383  hit tiles  0  places 0
+  PHerc0268   bands 3  map tiles  1400  hit tiles  0  places 0
+  PHerc0483A  bands 3  map tiles  1309  hit tiles  4  places 2
+  PHerc0483B  bands 3  map tiles  1359  hit tiles  0  places 0
+  PHerc0490A  bands 2  map tiles   895  hit tiles  0  places 0
+  PHerc0490B  bands 2  map tiles   786  hit tiles  0  places 0
+  PHerc0800   bands 3  map tiles  1406  hit tiles  7  places 6
+  PHerc0813   bands 7  map tiles  2772  hit tiles  8  places 6
+ALL OK

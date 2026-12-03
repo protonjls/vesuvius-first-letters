@@ -1,0 +1,22 @@
+code	grade	where	notes
+F0006	weak	middle, upper half	short horizontal bright bars in a loose cluster ~1 cm wide; no separable letter shapes; resembles bar/blob field
+F0019	weak	left third, lower half	bright ring outline around a dark spot (~5 mm); ring-around-void type false positive
+F0032	weak	centre-left, upper half	cm-scale bright ring/cluster plus scattered blobs; amorphous, no row
+F0037	weak	left edge, lower part	bright ring/loop ~5 mm near strip end; isolated, ring-outline type
+F0047	weak	centre-right, middle and lower	dense field of short horizontal bars (fibre-like); no letter rows; appears to be the same region as F0269 (crops correlate ~0.6)
+F0124	weak	right half, lower half	two near-vertical bright streaks ~8-10 mm long side by side plus blobs; crack/seam-like single strokes, not letters
+F0172	weak	centre, upper edge	two or three isolated vertical/curved strokes (one ")"-like ~4 mm); widely spaced, not a row
+F0199	weak	right quarter, full height	stacked horizontal bright streaks at ~3-5 mm pitch; fibre/streak texture rather than letters
+F0203	weak	centre-right, middle	cm-scale bright patch with curly strokes (~12 mm); amorphous, no row
+F0234	weak	right half, lower edge	horizontal bright bars along lower border; streaks, no separable forms
+F0251	weak	right half, lower middle	curly squiggle/ring network ~8 mm; same feature as F0354 (overlap); ring-outline type
+F0269	weak	centre-right, middle	dense horizontal bar field (fibre-like); same region as F0047
+F0344	weak	left third, full height	two parallel vertical bright bands ~1 cm long; crack/seam streaks
+F0354	weak	left third, middle	curly squiggle/ring network ~8 mm; same feature as F0251
+F0386	weak	whole tile	dense horizontal bar field; fibre-like texture, no letter rows
+F0447	weak	left third, lower half	bright horizontal bars at strip end; streaks
+F0468	weak	left half, middle	horizontal bar field near strip end; fibre-like
+F0478	weak	right half, lower edge	long horizontal bright streak along lower border; one-stroke streak
+F0497	weak	centre, lower half	diagonal band of short bright bars; blob/bar field without separable letters; similar region to F0501
+F0501	weak	centre, lower half	row of short bright bars (horizontal dashes) ~1.5 cm; shapeless dashes, no letter forms; similar region to F0497
+# sheets viewed: 42; tiles graded candidate+: 0

@@ -1,0 +1,43 @@
+code	grade	where	notes
+D0002	weak	centre	amorphous cm-scale bright patch cluster; no rows
+D0012	weak	centre	two blob clusters; shapeless
+D0013	weak	left edge	ring outline around dark void (known FP type)
+D0014	weak	left third	two isolated blob clusters
+D0030	weak	left third, middle	single isolated arc form
+D0031	weak	centre	blob clusters, no row structure
+D0035	weak	right-centre	single isolated arc
+D0053	weak	left third, upper middle	short row of 3-4 shapeless blobs
+D0062	weak	centre-right	single curved bar
+D0063	weak	centre	single curved bright stroke
+D0069	weak	centre	cm-scale amorphous patch
+D0073	weak	upper band	blobs along upper edge, shapeless
+D0076	weak	centre-left	dense blob field, no rows
+D0079	weak	upper band, full width	band of shapeless blobs (zoomed); no letter forms
+D0087	weak	centre	cm-scale amorphous patch
+D0092	weak	centre-right	single loop/ring form
+D0108	weak	left third	single loop
+D0109	weak	left third and centre	blob clusters, shapeless
+D0114	weak	upper-left	row of blobs along top edge, shapeless
+D0123	weak	left-centre	vertical column of blobs (seam-like)
+D0132	weak	left-centre	amorphous patch
+D0136	weak	lower centre	single ring
+D0139	weak	upper-left	band of blobs with curved strokes (zoomed); no separable letters
+D0144	weak	right third	amorphous patch
+D0165	weak	whole tile	scattered short bars/blobs, no rows (zoomed)
+D0196	weak	centre	blob band (zoomed); shapeless
+D0203	weak	lower middle	row of ~4 shapeless blobs; same feature as D0220 (overlap)
+D0220	weak	lower middle; upper right	row of 4-5 shapeless blobs near border (zoomed 4x) + diagonal streak upper right; same row as D0203
+D0254	weak	upper-left	single loop/ring
+D0268	weak	upper edge, left half	row of faint blobs along top edge (zoomed)
+D0281	weak	upper right	blob band (zoomed), shapeless
+D0293	weak	upper third	amorphous patches and a ring (zoomed)
+D0340	weak	upper-left	amorphous patch (zoomed)
+D0350	weak	upper right	ring/patch
+D0361	weak	upper edge	row of blobs (zoomed), shapeless
+D0374	weak	upper right	bright streaky band (zoomed)
+D0376	weak	left-centre	vertical stack of horizontal bars (zoomed); vertical not row; no letter forms
+D0377	weak	left third	horizontal bright bar cluster
+D0433	weak	centre-right	a few letter-sized curved blobs, scattered, no row (zoomed)
+D0440	weak	centre	amorphous patch
+D0453	weak	upper band	row of faint blobs (zoomed)
+# sheets viewed: 39; tiles graded candidate+: 0

@@ -1,0 +1,26 @@
+code	grade	where	notes
+M0024	weak	bottom half, centre-left to right edge; also upper-left lobe	row of bright blobs ~3-5 mm along lower part; zoom shows shapeless/merged blobs, no letter forms; upper-left lobe has 2-3 short horizontal bars, cluster not a row
+M0038	weak	lower right half	band of merged bright patches along a slightly tilted line ~2 cm long; amorphous, no separable strokes
+M0044	weak	upper edge, centre	row of 4-5 blobs hugging the upper surface border; likely edge effect
+M0062	weak	left third, lower half	one vertical bar ~3 mm plus adjacent blobs; isolated
+M0067	weak	lower centre-left	one inverted-V / lambda-like shape among speckle; isolated
+M0108	weak	lower half, centre to right	loose row of shapeless blobs; speckle-like on zoom
+M0120	weak	centre-left, lower middle	one arc/loop-like stroke ~4 mm (omicron/rho-like) near cluster of blobs; no row
+M0169	weak	left third, lower half	short row of 3-4 shapeless blobs
+M0171	weak	centre, middle	one elongated horizontal bar ~5 mm; isolated
+M0177	weak	lower third, left to centre	horizontal row of ~6 blobs over ~2.5 cm, regular-ish spacing but shapeless (no bars/arcs resolvable)
+M0183	weak	lower-left half, lower third	tilted band of merged bright patches ~2 cm long; amorphous streak, probably same feature as M0038 band (overlapping tile)
+M0186	weak	right half, lower half	merged bright patches and one horizontal bar pair upper-left; amorphous, cm-scale clusters
+M0195	weak	centre band, left to right	loose row of shapeless blobs ~2-3 mm across tile; speckle on zoom
+M0222	weak	left third and centre, middle	one vertical bar ~3 mm (upper-left lobe), one tilted bar ~4 mm (centre); isolated, not a regular row
+M0232	weak	lower-middle band, full width	row of ~10 shapeless blobs along one line across tile; spacing irregular, no stroke shapes on zoom
+M0301	weak	centre-left and centre-right, middle	one vertical bar ~3 mm (centre-left) and one small oval/loop ~4 mm with tail (centre-right); isolated, no row
+M0352	weak	centre, lower half; left edge lower	~6 mm cluster of looped bright strokes (S/8-like) around dark voids plus amorphous patch at left edge; ring-around-void / cm-patch pattern, not a row; possibly same feature as M0356
+M0355	weak	middle band, left to centre-right	loose row of 5-6 shapeless blobs ~2-3 mm; speckle on zoom
+M0356	weak	centre, lower half	~1.5 cm cluster of looped strokes around dark voids; amorphous, possibly same feature as M0352
+M0370	weak	right third, middle	~6 mm cluster of 3 stacked parallel curved bars (Xi/equals-like) plus one short bar below; single form, could be fibre/crack bundle
+M0389	weak	lower centre; upper right	one U/omega-like stroke group ~5 mm (lower centre) and one tilted bar ~5 mm (upper right, near edge); isolated, no row
+M0409	weak	left half, lower middle	borderline: two adjacent ~5-6 mm stroke groups ~6 mm apart (a bent loop/omega-like form, then 3 stacked curved bars like M0370) plus an amorphous patch at left edge; only 2 distinct forms, larger than typical letters, no continuation to the right
+M0437	weak	lower-middle band, centre to right	loose row of shapeless blobs; speckle on zoom
+M0462	weak	lower-left half, middle	loose row of shapeless blobs ~2-3 mm; speckle on zoom
+# sheets viewed: 39; tiles graded candidate+: 0
