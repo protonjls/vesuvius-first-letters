@@ -88,7 +88,7 @@ hit tiles, places taken to controls, the best mean blind legible count, the bar,
 | snap + keep + re-grid | 1.2–2.1 h on 8 CPU cores, ~45 GB RAM |
 | Studio maps of all kept windings + nulls | 5.7–9.6 h on a 1g.10gb slice (mean 7.5 over the 30 bands), split into 6 array tasks |
 | contact sheets | ~2 min on 2 CPU cores |
-| blind review | 3 LLM reviewers × 35–45 sheets |
+| blind review | 3 LLM reviewers × 31–45 sheets |
 | controls per place | 0.3–0.9 h on a 1g.10gb slice (7 variants of one 4340-px window) |
 | blind letter count per pack | 4 LLM readers, 7–18 panels |
 
