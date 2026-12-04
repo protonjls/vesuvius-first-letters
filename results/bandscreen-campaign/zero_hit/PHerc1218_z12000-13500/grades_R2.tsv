@@ -1,0 +1,30 @@
+code	grade	where	notes
+Y0057	candidate	left-centre to centre, middle and lower rows (approx 0.6-2.5 cm from left)	Low confidence. Two to three rows of short horizontal bright bars (~3-4 mm long, ~2 mm apart in a pair) with ~5 mm row pitch, plus an E/Xi-like vertical+bars form at centre; bars partly merge and follow the 1-mm block grid, so it may be horizontal striping rather than letters. Zoom: zoom/Y0057.png, zoom/Y0057_x5.png
+Y0200	candidate	left third, upper edge	Low confidence. Three curved stroke forms in a row ~2.5 mm tall: V/U shape, hook/curl, S-like loop; sits close to the upper no-surface border and next to an amorphous bright cluster below. Zoom: zoom/Y0200.png, zoom/Y0200_x5.png
+Y0016	weak	right third, upper-middle and lower rows	Two horizontal bars/blob rows ~5 mm apart (similar texture to Y0057), no separable letter shapes. Zoom: zoom/Y0016.png
+Y0015	weak	left-centre, whole height	Dense cluster of shapeless blobs, no rows. Zoom: zoom/Y0015.png
+Y0022	weak	left third, upper half	Cluster of bright blobs/curves (sheet view only)
+Y0026	weak	centre-left and centre-right	Two amorphous blob clusters, no rows. Zoom: zoom/Y0026.png
+Y0029	weak	left-centre, middle	Ring outline around dark void (known FP type) plus blobs. Zoom: zoom/Y0029.png
+Y0031	weak	left-centre	Blob cluster (sheet view only)
+Y0039	weak	centre, middle-lower	Arch/Lambda-like curved blob and S-like blob cluster; isolated, no row. Zoom: zoom/Y0039.png
+Y0062	weak	centre, upper-middle	Few small curved blobs in diagonal, faint. Zoom: zoom/Y0062.png
+Y0064	weak	left-centre, upper half	Ring-like outline (~5 mm) and one isolated arc stroke; ring is too large for a letter. Zoom: zoom/Y0064.png
+Y0066	weak	left edge	Amorphous bright cluster at tile edge. Zoom: zoom/Y0066.png
+Y0083	weak	centre, middle	One isolated curl/hook stroke near crack lines. Zoom: zoom/Y0083.png
+Y0084	weak	left third	Blob cluster, triangle-like blob; no row. Zoom: zoom/Y0084.png
+Y0089	weak	centre, lower half	cm-scale amorphous bright patch (FP type). Zoom: zoom/Y0089.png
+Y0091	weak	left edge, lower half	Blob cluster at edge. Zoom: zoom/Y0091.png
+Y0115	weak	left half	Dense blob field with one loop-like blob; no rows. Zoom: zoom/Y0115.png
+Y0122	weak	centre, middle	Single elongated horizontal bright bar. Zoom: zoom/Y0122.png
+Y0135	weak	centre-left lower and right	Blob clusters (sheet view only)
+Y0160	weak	right half, middle row	Horizontal row of shapeless blobs. Zoom: zoom/Y0160.png
+Y0173	weak	right edge, middle	Small curved blob cluster near crack. Zoom: zoom/Y0173.png
+Y0176	weak	centre-left	One arc/C-like curved blob with neighbours; isolated. Zoom: zoom/Y0176.png
+Y0182	weak	centre and right edge	Scattered blobs; one horizontal bar at lower right. Zoom: zoom/Y0182.png
+Y0186	weak	centre-right	Blob pairs, vertical streak-like column. Zoom: zoom/Y0186.png
+Y0201	weak	centre, middle	One stacked-arc (E/Sigma-like) curl form, isolated. Zoom: zoom/Y0201.png
+Y0217	weak	right half	Diffuse blob field. Zoom: zoom/Y0217.png
+Y0230	weak	right third	Blob cluster (sheet view only)
+Y0239	weak	centre-left	Blob cluster, no rows. Zoom: zoom/Y0239.png
+# sheets viewed: 20; tiles graded candidate+: 2

@@ -153,6 +153,10 @@ python3 bandscreen/screen_score.py band/key.tsv R1/grades.tsv R2/grades.tsv R3/g
 `fit_overrides.json` holds the `fit_spiral` settings we changed from d63d3e968's defaults: tracks on, `grad_mag` dense
 spacing, no outer shell, no patches, one flow stage. On an H100 MIG 2g.20gb slice, a 1500-slice band took about
 1.3 h to fit.
+At d63d3e968 a fit exports windings 10–129 only: `shell_outer_winding_idx` (default 130) bounds both the dense losses and
+the exported range. For a large scroll, merge `fit_overrides_outer200.json` as well (index 200, gap-expander capacity 214 =
+at least index + 3, 200 windings): on PHerc0175B z 11000–12500 that fit exported w010–w199, and 55 of the 70 windings past
+w129 found the sheet in the snap step (`../results/bandscreen-campaign/README.md`, "Outer windings").
 
 **Depth order.** VC3D's layer offsets follow the grid normal `d/dcol × d/drow`. Studio expects its 16 planes in one order
 relative to the papyrus (`studio_infer.py`: S = offsets +8..−7, R = the mirror). `frame_sign.py` prints the sign of the
